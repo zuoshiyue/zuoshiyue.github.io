@@ -4,8 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # 每天 UTC 03:17（北京时间 11:17）重新扫描一次服务清单并巡检
-    - cron: "17 3 * * *"
+    # 每小时重新扫描一次服务清单并巡检（UTC 每小时的 :41）。
+    # GitHub 的定时调度常被延迟甚至丢弃，密度拉高后实际落地次数明显变多。
+    - cron: "41 * * * *"
   workflow_dispatch:
 
 permissions:
