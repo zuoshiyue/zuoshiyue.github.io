@@ -1,0 +1,109 @@
+name: Keep Alive Scheduler
+
+# 常驻调度：GitHub 的 cron 调度器对这几个仓库实际只有 ~1.7 次/天（实测间隔 10~19.5 小时），
+# 光靠 schedule 顶不住。这里用一条"常驻链路"顶替：
+#   · schedule 只负责把链路重新点着（叫醒）
+#   · 链路在运行期间按固定间隔调用 workflow_dispatch 触发数据工作流
+#   · 单次运行到点后"接力"下一棒，直到连续维持时长用完才停下等下次叫醒
+# GITHUB_TOKEN 触发 workflow_dispatch 是 GitHub 明确允许的（push 等事件才不行）。
+
+on:
+  schedule:
+    # 每 5 小时叫醒一次（UTC 每 5 小时的 :07）。叫醒后链路自己维持连续节奏。
+    - cron: '7 */5 * * *'
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: '数据工作流触发间隔（分钟）'
+        required: false
+        default: '15'
+      max_minutes:
+        description: '单次运行上限（分钟），到点接力下一棒'
+        required: false
+        default: '330'
+      chain_hours:
+        description: '连续维持总时长（小时），用完停下等下次定时叫醒'
+        required: false
+        default: '20'
+      since:
+        description: '链路起始时间戳（秒），内部使用'
+        required: false
+        default: ''
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: keepalive
+  # 新一轮叫醒 / 接力会取消上一轮，避免链路堆叠
+  cancel-in-progress: true
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: 按间隔触发数据抓取工作流
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TARGET: pages.yml
+          INTERVAL_MIN: ${{ inputs.minutes || '15' }}
+          MAX_MINUTES: ${{ inputs.max_minutes || '330' }}
+          CHAIN_HOURS: ${{ inputs.chain_hours || '20' }}
+          CHAIN_SINCE: ${{ inputs.since }}
+        run: |
+          set -uo pipefail
+
+          since="${CHAIN_SINCE:-}"
+          if [ -z "$since" ]; then since=$(date +%s); fi
+          interval=$(( INTERVAL_MIN * 60 ))
+          budget=$(( MAX_MINUTES * 60 ))
+          chain_deadline=$(( since + CHAIN_HOURS * 3600 ))
+          run_deadline=$(( $(date +%s) + budget ))
+
+          echo "▶ 常驻调度启动：间隔 ${INTERVAL_MIN} 分钟，本次上限 ${MAX_MINUTES} 分钟，链路截止 epoch ${chain_deadline}"
+
+          while :; do
+            now=$(date +%s)
+            if [ "$now" -ge "$run_deadline" ] || [ "$now" -ge "$chain_deadline" ]; then
+              break
+            fi
+
+            # 目标工作流还在排队或执行就跳过这一拍，避免运行堆积
+            busy=$(gh run list --repo "$REPO" --workflow "$TARGET" --limit 8 --json status \
+              --jq '[.[] | select(.status == "in_progress" or .status == "queued")] | length' 2>/dev/null || echo 1)
+            if [ "${busy:-1}" -eq 0 ]; then
+              if gh workflow run "$TARGET" --repo "$REPO" >/dev/null 2>&1; then
+                echo "$(date -u +%FT%TZ) 已触发 $TARGET"
+              else
+                echo "$(date -u +%FT%TZ) 触发 $TARGET 失败，跳过这一拍"
+              fi
+            else
+              echo "$(date -u +%FT%TZ) $TARGET 仍在排队/执行，跳过这一拍"
+            fi
+
+            # 睡到下一拍，但不要越过本次运行的截止时间
+            remain=$(( run_deadline - now ))
+            chain_remain=$(( chain_deadline - now ))
+            if [ "$chain_remain" -lt "$remain" ]; then remain=$chain_remain; fi
+            nap=$interval
+            if [ "$nap" -gt "$remain" ]; then nap=$remain; fi
+            if [ "$nap" -lt 1 ]; then nap=1; fi
+            sleep "$nap"
+          done
+
+          now=$(date +%s)
+          if [ "$now" -lt "$chain_deadline" ]; then
+            # 连续维持时长还没用完：接力下一棒，保持节奏不断档
+            if gh workflow run keepalive.yml --repo "$REPO" \
+                -f minutes="$INTERVAL_MIN" -f max_minutes="$MAX_MINUTES" \
+                -f chain_hours="$CHAIN_HOURS" -f since="$since" >/dev/null 2>&1; then
+              echo "▶ 已接力下一棒（链路将于 epoch ${chain_deadline} 结束）"
+            else
+              echo "▶ 接力失败，等待下一次定时叫醒"
+            fi
+          else
+            echo "▶ 连续维持时长已到，停下等待下一次定时叫醒"
+          fi
