@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-12-14T01:58:39.644Z",
+  "checkedAt": "2026-12-14T01:58:39.644Z",
+  "owner": "zuoshiyue",
+  "hub": "https://zuoshiyue.github.io/",
+  "count": 3,
+  "sites": [
+    {
+      "key": "zuoshiyue/trending-radar",
+      "name": "trending-radar",
+      "displayName": "热榜雷达",
+      "url": "https://zuoshiyue.github.io/trending-radar/",
+      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
+      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
+      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "资讯",
+        "每日更新"
+      ],
+      "pinned": true,
+      "origin": "pages",
+      "pushedAt": "2026-12-13T17:48:14Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 732,
+      "checkedAt": "2026-12-14T01:58:39.644Z"
+    },
+    {
+      "key": "zuoshiyue/oil-price-viewer",
+      "name": "oil-price-viewer",
+      "displayName": "原油价格看板",
+      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
+      "description": "",
+      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "pinned": false,
+      "origin": "pages",
+      "pushedAt": "2026-12-13T23:55:19Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 616,
+      "checkedAt": "2026-12-14T01:58:39.644Z"
+    },
+    {
+      "key": "zuoshiyue/gold-price-viewer",
+      "name": "gold-price-viewer",
+      "displayName": "黄金价格看板",
+      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
+      "description": "",
+      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "pinned": false,
+      "origin": "pages",
+      "pushedAt": "2026-12-13T13:40:07Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 743,
+      "checkedAt": "2026-12-14T01:58:39.644Z"
+    }
+  ]
+}

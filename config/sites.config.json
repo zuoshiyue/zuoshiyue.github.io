@@ -1,0 +1,21 @@
+{
+  "_说明": "手写补充配置。自动发现之外，这里可以改显示名、写备注、加标签、置顶，或挂上不在 GitHub Pages 上的外部服务。改完 push，CI 会重新生成 data/sites.json。",
+  "displayName": {
+    "zuoshiyue/trending-radar": "热榜雷达",
+    "zuoshiyue/oil-price-viewer": "原油价格看板",
+    "zuoshiyue/gold-price-viewer": "黄金价格看板"
+  },
+  "notes": {
+    "zuoshiyue/trending-radar": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
+    "zuoshiyue/oil-price-viewer": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
+    "zuoshiyue/gold-price-viewer": "黄金价格实时行情与走势，部署在 GitHub Pages。"
+  },
+  "tags": {
+    "zuoshiyue/trending-radar": ["资讯", "每日更新"],
+    "zuoshiyue/oil-price-viewer": ["行情", "工具"],
+    "zuoshiyue/gold-price-viewer": ["行情", "工具"]
+  },
+  "pinned": ["zuoshiyue/trending-radar"],
+  "hidden": [],
+  "extra": []
+}

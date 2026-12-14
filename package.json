@@ -1,0 +1,12 @@
+{
+  "name": "zuoshiyue-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "服务总台 · 自动收录 GitHub Pages 部署并每日巡检的个人导航站",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve . -l 4321",
+    "build": "node scripts/build.mjs",
+    "discover": "node scripts/discover.mjs"
+  }
+}

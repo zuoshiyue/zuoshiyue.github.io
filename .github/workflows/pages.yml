@@ -1,0 +1,65 @@
+name: Update & Deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 每天 UTC 03:17（北京时间 11:17）重新扫描一次服务清单并巡检
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: 扫描清单并构建
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 扫描仓库与 Pages 状态
+        run: node scripts/discover.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 构建静态站点
+        run: node scripts/build.mjs
+
+      - name: 提交清单
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "data: 更新服务清单与健康状态"
+          file_pattern: data/sites.json
+          branch: main
+
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: 上传站点产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: 发布到 GitHub Pages
+    needs: update
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
