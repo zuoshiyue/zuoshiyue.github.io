@@ -57,10 +57,19 @@ jobs:
           set -uo pipefail
 
           since="${CHAIN_SINCE:-}"
+          case "$since" in ''|*[!0-9]*) since="";; esac
           if [ -z "$since" ]; then since=$(date +%s); fi
-          interval=$(( INTERVAL_MIN * 60 ))
-          budget=$(( MAX_MINUTES * 60 ))
-          chain_deadline=$(( since + CHAIN_HOURS * 3600 ))
+
+          # 输入可能是小数或非数字，统一用 awk 换算成整数秒，避免 bash 算术直接报错
+          to_seconds() { awk -v v="$1" -v u="$2" 'BEGIN { d = (v == "" ? 0 : v) + 0; if (d < 0) d = 0; printf "%d", d * u }'; }
+          interval=$(to_seconds "$INTERVAL_MIN" 60)
+          budget=$(to_seconds "$MAX_MINUTES" 60)
+          chain_len=$(to_seconds "$CHAIN_HOURS" 3600)
+          if [ "$interval" -lt 60 ]; then interval=60; fi
+          if [ "$budget" -lt 60 ]; then budget=60; fi
+          if [ "$chain_len" -lt 60 ]; then chain_len=60; fi
+
+          chain_deadline=$(( since + chain_len ))
           run_deadline=$(( $(date +%s) + budget ))
 
           echo "▶ 常驻调度启动：间隔 ${INTERVAL_MIN} 分钟，本次上限 ${MAX_MINUTES} 分钟，链路截止 epoch ${chain_deadline}"
