@@ -105,6 +105,8 @@ html[data-theme="light"] .icon-moon{display:none}
 .hero-sub{font-size:15.5px;color:var(--dim);max-width:560px;line-height:1.85}
 .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .meta-chip{font-size:12px;color:var(--mute);border:1px dashed var(--line-strong);border-radius:9px;padding:5px 11px;background:var(--panel-2)}
+.meta-chip--link{text-decoration:none;cursor:pointer;transition:color .2s var(--ease),border-color .2s var(--ease)}
+.meta-chip--link:hover{color:var(--text);border-color:var(--accent);border-style:solid}
 
 .stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .stat-tile{padding:18px 18px 16px;border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(160deg,var(--panel),var(--panel-2));box-shadow:var(--shadow-md);position:relative;overflow:hidden}
