@@ -81,7 +81,7 @@ jobs:
             fi
 
             # 目标工作流还在排队或执行就跳过这一拍，避免运行堆积
-            busy=$(gh run list --repo "$REPO" --workflow "$TARGET" --limit 8 --json status \
+            busy=$(gh run list --repo "$REPO" --workflow "$TARGET" --limit 20 --json status \
               --jq '[.[] | select(.status == "in_progress" or .status == "queued")] | length' 2>/dev/null || echo 1)
             if [ "${busy:-1}" -eq 0 ]; then
               if gh workflow run "$TARGET" --repo "$REPO" >/dev/null 2>&1; then
