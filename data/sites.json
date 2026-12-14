@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:18:25.813Z",
-  "checkedAt": "2026-12-14T17:18:25.813Z",
+  "generatedAt": "2026-12-14T17:33:26.380Z",
+  "checkedAt": "2026-12-14T17:33:26.380Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
@@ -20,11 +20,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T17:18:21Z",
+      "pushedAt": "2026-12-14T17:33:23Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 149,
-      "checkedAt": "2026-12-14T17:18:25.813Z"
+      "latencyMs": 79,
+      "checkedAt": "2026-12-14T17:33:26.380Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -41,11 +41,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T17:03:41Z",
+      "pushedAt": "2026-12-14T17:18:49Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 216,
-      "checkedAt": "2026-12-14T17:18:25.813Z"
+      "latencyMs": 90,
+      "checkedAt": "2026-12-14T17:33:26.380Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -62,11 +62,11 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T17:03:34Z",
+      "pushedAt": "2026-12-14T17:18:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 131,
-      "checkedAt": "2026-12-14T17:18:25.813Z"
+      "latencyMs": 83,
+      "checkedAt": "2026-12-14T17:33:26.380Z"
     }
   ]
 }
