@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:48:29.896Z",
-  "checkedAt": "2026-12-14T12:48:29.896Z",
+  "generatedAt": "2026-12-14T13:03:32.193Z",
+  "checkedAt": "2026-12-14T13:03:32.193Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
@@ -20,11 +20,11 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T12:48:27Z",
+      "pushedAt": "2026-12-14T13:03:28Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 145,
-      "checkedAt": "2026-12-14T12:48:29.896Z"
+      "latencyMs": 121,
+      "checkedAt": "2026-12-14T13:03:32.193Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -41,11 +41,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T12:48:19Z",
+      "pushedAt": "2026-12-14T13:03:22Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 193,
-      "checkedAt": "2026-12-14T12:48:29.896Z"
+      "latencyMs": 113,
+      "checkedAt": "2026-12-14T13:03:32.193Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -62,11 +62,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T12:33:36Z",
+      "pushedAt": "2026-12-14T12:48:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 136,
-      "checkedAt": "2026-12-14T12:48:29.896Z"
+      "latencyMs": 121,
+      "checkedAt": "2026-12-14T13:03:32.193Z"
     }
   ]
 }
