@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T01:58:39.644Z",
-  "checkedAt": "2026-12-14T01:58:39.644Z",
+  "generatedAt": "2026-12-14T02:02:59.460Z",
+  "checkedAt": "2026-12-14T02:02:59.460Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
@@ -24,8 +24,8 @@
       "pushedAt": "2026-12-13T17:48:14Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 732,
-      "checkedAt": "2026-12-14T01:58:39.644Z"
+      "latencyMs": 108,
+      "checkedAt": "2026-12-14T02:02:59.460Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -46,8 +46,8 @@
       "pushedAt": "2026-12-13T23:55:19Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 616,
-      "checkedAt": "2026-12-14T01:58:39.644Z"
+      "latencyMs": 149,
+      "checkedAt": "2026-12-14T02:02:59.460Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -68,8 +68,8 @@
       "pushedAt": "2026-12-13T13:40:07Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 743,
-      "checkedAt": "2026-12-14T01:58:39.644Z"
+      "latencyMs": 129,
+      "checkedAt": "2026-12-14T02:02:59.460Z"
     }
   ]
 }
