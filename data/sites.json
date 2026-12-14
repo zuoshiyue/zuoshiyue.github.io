@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T14:17:56.960Z",
-  "checkedAt": "2026-12-14T14:17:56.960Z",
+  "generatedAt": "2026-12-14T14:32:56.239Z",
+  "checkedAt": "2026-12-14T14:32:56.239Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
@@ -20,32 +20,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T14:17:50Z",
+      "pushedAt": "2026-12-14T14:32:50Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 58,
-      "checkedAt": "2026-12-14T14:17:56.960Z"
-    },
-    {
-      "key": "zuoshiyue/gold-price-viewer",
-      "name": "gold-price-viewer",
-      "displayName": "黄金价格看板",
-      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
-      "description": "",
-      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-14T14:03:08Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 256,
-      "checkedAt": "2026-12-14T14:17:56.960Z"
+      "latencyMs": 306,
+      "checkedAt": "2026-12-14T14:32:56.239Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -62,11 +41,32 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T14:03:04Z",
+      "pushedAt": "2026-12-14T14:18:17Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 66,
-      "checkedAt": "2026-12-14T14:17:56.960Z"
+      "latencyMs": 164,
+      "checkedAt": "2026-12-14T14:32:56.239Z"
+    },
+    {
+      "key": "zuoshiyue/gold-price-viewer",
+      "name": "gold-price-viewer",
+      "displayName": "黄金价格看板",
+      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
+      "description": "",
+      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T14:18:12Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 140,
+      "checkedAt": "2026-12-14T14:32:56.239Z"
     }
   ]
 }
