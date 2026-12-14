@@ -38,6 +38,8 @@ html[data-theme="light"]{
 }
 
 *{box-sizing:border-box}
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="light"]{color-scheme:light}
 html,body{margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{
@@ -142,7 +144,8 @@ html[data-theme="light"] .icon-moon{display:none}
 .card-titles{flex:1;min-width:0}
 .card-name{font-size:16px;font-weight:650;letter-spacing:-.2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .pill{font-size:10.5px;padding:2px 8px;border-radius:999px;border:1px solid rgba(227,179,65,.45);color:var(--amber);background:rgba(227,179,65,.12);font-weight:500}
-.card-path{font-size:11.5px;color:var(--mute);margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card-path{font-size:11.5px;color:var(--dim);margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;max-width:100%;padding:2px 9px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);cursor:pointer;text-align:left;transition:all .18s var(--ease)}
+.card-path:hover{color:var(--accent);border-color:rgba(124,140,255,.45);background:rgba(124,140,255,.1)}
 .dot{width:9px;height:9px;border-radius:50%;flex-shrink:0;margin-top:8px}
 .dot.ok{background:var(--green);box-shadow:0 0 0 3px rgba(63,185,80,.16)}
 .dot.bad{background:var(--red);box-shadow:0 0 0 3px rgba(248,81,73,.16)}
