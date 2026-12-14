@@ -1,31 +1,10 @@
 {
-  "generatedAt": "2026-12-14T02:35:53.487Z",
-  "checkedAt": "2026-12-14T02:35:53.487Z",
+  "generatedAt": "2026-12-14T03:08:20.380Z",
+  "checkedAt": "2026-12-14T03:08:20.380Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
   "sites": [
-    {
-      "key": "zuoshiyue/oil-price-viewer",
-      "name": "oil-price-viewer",
-      "displayName": "原油价格看板",
-      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
-      "description": "",
-      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-13T23:55:19Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 164,
-      "checkedAt": "2026-12-14T02:35:53.487Z"
-    },
     {
       "key": "zuoshiyue/trending-radar",
       "name": "trending-radar",
@@ -41,11 +20,11 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-13T17:48:14Z",
+      "pushedAt": "2026-12-14T03:08:17Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 122,
-      "checkedAt": "2026-12-14T02:35:53.487Z"
+      "latencyMs": 225,
+      "checkedAt": "2026-12-14T03:08:20.380Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -62,11 +41,32 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-13T13:40:07Z",
+      "pushedAt": "2026-12-14T03:06:54Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 106,
-      "checkedAt": "2026-12-14T02:35:53.487Z"
+      "latencyMs": 255,
+      "checkedAt": "2026-12-14T03:08:20.380Z"
+    },
+    {
+      "key": "zuoshiyue/oil-price-viewer",
+      "name": "oil-price-viewer",
+      "displayName": "原油价格看板",
+      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
+      "description": "",
+      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T03:06:41Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 121,
+      "checkedAt": "2026-12-14T03:08:20.380Z"
     }
   ]
 }
