@@ -1,10 +1,31 @@
 {
-  "generatedAt": "2026-12-14T22:48:33.378Z",
-  "checkedAt": "2026-12-14T22:48:33.378Z",
+  "generatedAt": "2026-12-14T23:03:40.582Z",
+  "checkedAt": "2026-12-14T23:03:40.582Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
   "sites": [
+    {
+      "key": "zuoshiyue/oil-price-viewer",
+      "name": "oil-price-viewer",
+      "displayName": "原油价格看板",
+      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
+      "description": "",
+      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T23:03:37Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 432,
+      "checkedAt": "2026-12-14T23:03:40.582Z"
+    },
     {
       "key": "zuoshiyue/gold-price-viewer",
       "name": "gold-price-viewer",
@@ -20,11 +41,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T22:33:52Z",
+      "pushedAt": "2026-12-14T22:48:55Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 143,
-      "checkedAt": "2026-12-14T22:48:33.378Z"
+      "latencyMs": 292,
+      "checkedAt": "2026-12-14T23:03:40.582Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -41,32 +62,11 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T22:33:37Z",
+      "pushedAt": "2026-12-14T22:48:40Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 138,
-      "checkedAt": "2026-12-14T22:48:33.378Z"
-    },
-    {
-      "key": "zuoshiyue/oil-price-viewer",
-      "name": "oil-price-viewer",
-      "displayName": "原油价格看板",
-      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
-      "description": "",
-      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-14T22:33:30Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 165,
-      "checkedAt": "2026-12-14T22:48:33.378Z"
+      "latencyMs": 152,
+      "checkedAt": "2026-12-14T23:03:40.582Z"
     }
   ]
 }
