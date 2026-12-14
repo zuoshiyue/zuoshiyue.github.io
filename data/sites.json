@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T23:18:40.258Z",
-  "checkedAt": "2026-12-14T23:18:40.258Z",
+  "generatedAt": "2026-12-14T23:33:45.526Z",
+  "checkedAt": "2026-12-14T23:33:45.526Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
@@ -20,32 +20,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T23:03:50Z",
+      "pushedAt": "2026-12-14T23:18:56Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 125,
-      "checkedAt": "2026-12-14T23:18:40.258Z"
-    },
-    {
-      "key": "zuoshiyue/trending-radar",
-      "name": "trending-radar",
-      "displayName": "热榜雷达",
-      "url": "https://zuoshiyue.github.io/trending-radar/",
-      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
-      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
-      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "资讯",
-        "每日更新"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-14T23:03:40Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 129,
-      "checkedAt": "2026-12-14T23:18:40.258Z"
+      "latencyMs": 130,
+      "checkedAt": "2026-12-14T23:33:45.526Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -62,11 +41,32 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T23:03:37Z",
+      "pushedAt": "2026-12-14T23:18:42Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 132,
-      "checkedAt": "2026-12-14T23:18:40.258Z"
+      "latencyMs": 141,
+      "checkedAt": "2026-12-14T23:33:45.526Z"
+    },
+    {
+      "key": "zuoshiyue/trending-radar",
+      "name": "trending-radar",
+      "displayName": "热榜雷达",
+      "url": "https://zuoshiyue.github.io/trending-radar/",
+      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
+      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
+      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "资讯",
+        "每日更新"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T23:18:41Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 142,
+      "checkedAt": "2026-12-14T23:33:45.526Z"
     }
   ]
 }
