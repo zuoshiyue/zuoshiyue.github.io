@@ -1,31 +1,10 @@
 {
-  "generatedAt": "2026-12-14T22:03:26.753Z",
-  "checkedAt": "2026-12-14T22:03:26.753Z",
+  "generatedAt": "2026-12-14T22:18:30.624Z",
+  "checkedAt": "2026-12-14T22:18:30.624Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
   "sites": [
-    {
-      "key": "zuoshiyue/gold-price-viewer",
-      "name": "gold-price-viewer",
-      "displayName": "黄金价格看板",
-      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
-      "description": "",
-      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-14T21:48:45Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 140,
-      "checkedAt": "2026-12-14T22:03:26.753Z"
-    },
     {
       "key": "zuoshiyue/oil-price-viewer",
       "name": "oil-price-viewer",
@@ -41,11 +20,32 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T21:48:29Z",
+      "pushedAt": "2026-12-14T22:18:28Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 124,
-      "checkedAt": "2026-12-14T22:03:26.753Z"
+      "latencyMs": 141,
+      "checkedAt": "2026-12-14T22:18:30.624Z"
+    },
+    {
+      "key": "zuoshiyue/gold-price-viewer",
+      "name": "gold-price-viewer",
+      "displayName": "黄金价格看板",
+      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
+      "description": "",
+      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T22:03:44Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 173,
+      "checkedAt": "2026-12-14T22:18:30.624Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -62,11 +62,11 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T21:48:29Z",
+      "pushedAt": "2026-12-14T22:03:39Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 155,
-      "checkedAt": "2026-12-14T22:03:26.753Z"
+      "latencyMs": 149,
+      "checkedAt": "2026-12-14T22:18:30.624Z"
     }
   ]
 }
