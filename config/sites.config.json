@@ -1,5 +1,5 @@
 {
-  "_说明": "手写补充配置。自动发现之外，这里可以改显示名、写备注、加标签、置顶，或挂上不在 GitHub Pages 上的外部服务。改完 push，CI 会重新生成 data/sites.json。",
+  "_说明": "手写补充配置。自动发现之外，这里可以改显示名、写备注、加标签，或挂上不在 GitHub Pages 上的外部服务。改完 push，CI 会重新生成 data/sites.json。",
   "displayName": {
     "zuoshiyue/trending-radar": "热榜雷达",
     "zuoshiyue/oil-price-viewer": "原油价格看板",
@@ -15,7 +15,6 @@
     "zuoshiyue/oil-price-viewer": ["行情", "工具"],
     "zuoshiyue/gold-price-viewer": ["行情", "工具"]
   },
-  "pinned": ["zuoshiyue/trending-radar"],
   "hidden": [],
   "extra": []
 }

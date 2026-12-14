@@ -6,7 +6,7 @@ zuoshiyue 的个人服务导航台，托管在 GitHub Pages 根域名：<https:/
 
 - **自动发现**：CI 每天扫描 `zuoshiyue` 名下的公开仓库，找出哪些开了 Pages（或填了外部主页），自动推导出访问地址并生成卡片。你新部署一个仓库，隔天它自己就出现在导航里，不用手动登记。
 - **每日巡检**：每次刷新时并发请求每个服务首页，记下 HTTP 状态码与耗时，卡片右上角显示绿点（在线）/ 红点（异常）。
-- **手写补充**：`config/sites.config.json` 里可以改显示名、写备注、加标签、置顶，或挂上不在 GitHub Pages 上的外部服务。
+- **手写补充**：`config/sites.config.json` 里可以改显示名、写备注、加标签，或挂上不在 GitHub Pages 上的外部服务。
 
 ## 目录结构
 
@@ -16,7 +16,7 @@ zuoshiyue 的个人服务导航台，托管在 GitHub Pages 根域名：<https:/
 ├── assets/
 │   ├── css/style.css           # 深/浅双主题样式
 │   └── js/app.js               # 清单渲染、筛选、搜索、状态展示
-├── config/sites.config.json    # 手写补充配置（显示名/备注/标签/置顶/外部服务）
+├── config/sites.config.json    # 手写补充配置（显示名/备注/标签/外部服务）
 ├── data/sites.json             # 自动生成的清单（含健康状态）
 ├── scripts/
 │   ├── discover.mjs            # 扫描 + 巡检 + 合并配置 → data/sites.json

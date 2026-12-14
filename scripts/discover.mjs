@@ -106,7 +106,6 @@ async function main() {
 
   const config = JSON.parse(await readFile(CONFIG, "utf8"));
   const hidden = config.hidden || [];
-  const pinnedList = config.pinned || [];
 
   const candidates = [];
   for (const repo of repos) {
@@ -143,7 +142,6 @@ async function main() {
       language: repo.language || "",
       topics: repo.topics || [],
       tags: (config.tags && config.tags[OWNER + "/" + repo.name]) || [],
-      pinned: pinnedList.indexOf(OWNER + "/" + repo.name) >= 0,
       origin: origin,
       pushedAt: repo.pushed_at || "",
       status: "unknown",
@@ -165,7 +163,6 @@ async function main() {
       language: extra.language || "",
       topics: [],
       tags: extra.tags || [],
-      pinned: !!extra.pinned,
       origin: "manual",
       pushedAt: extra.pushedAt || "",
       status: "unknown",
@@ -188,10 +185,7 @@ async function main() {
     if (r.finalUrl && r.finalUrl !== site.url) site.finalUrl = r.finalUrl;
   }
 
-  candidates.sort((a, b) => {
-    if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
-    return (b.pushedAt || "").localeCompare(a.pushedAt || "");
-  });
+  candidates.sort((a, b) => (b.pushedAt || "").localeCompare(a.pushedAt || ""));
 
   const out = {
     generatedAt: now,

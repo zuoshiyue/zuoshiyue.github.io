@@ -10,7 +10,7 @@
     meta: {},
     status: "all",
     tag: "all",
-    sort: "pinned",
+    sort: "recent",
     query: "",
     loading: false,
     error: ""
@@ -149,9 +149,7 @@
       '<div class="card-head">' +
         '<span class="tile" style="background:' + bg + '"><span class="mono">' + esc(monogram(site.displayName || site.name)) + "</span>" + favicon + "</span>" +
         '<div class="card-titles">' +
-          '<h3 class="card-name">' + esc(site.displayName || site.name) +
-            (site.pinned ? '<span class="pill">置顶</span>' : "") +
-          "</h3>" +
+          '<h3 class="card-name">' + esc(site.displayName || site.name) + "</h3>" +
           '<button class="card-path" data-copy="' + esc(site.url) + '" title="点击复制完整地址">' + esc(path) + "</button>" +
         "</div>" +
         '<span class="dot ' + status + '" title="' + esc(statusText) + '"></span>' +
@@ -193,15 +191,10 @@
         if (ra !== rb) return ra - rb;
         return (b.pushedAt || "").localeCompare(a.pushedAt || "");
       });
-    } else if (state.sort === "recent") {
-      arr.sort(function (a, b) { return (b.pushedAt || "").localeCompare(a.pushedAt || ""); });
     } else if (state.sort === "name") {
       arr.sort(function (a, b) { return (a.displayName || a.name || "").localeCompare(b.displayName || b.name || ""); });
     } else {
-      arr.sort(function (a, b) {
-        if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
-        return (b.pushedAt || "").localeCompare(a.pushedAt || "");
-      });
+      arr.sort(function (a, b) { return (b.pushedAt || "").localeCompare(a.pushedAt || ""); });
     }
     return arr;
   }
@@ -300,19 +293,7 @@
 
   function render() {
     var list = visibleSites();
-    var pinned = list.filter(function (s) { return s.pinned; });
-    var rest = list.filter(function (s) { return !s.pinned; });
-
-    if (el.pinnedWrap) {
-      if (pinned.length) {
-        el.pinnedWrap.hidden = false;
-        renderGrid(pinned, el.pinnedGrid);
-      } else {
-        el.pinnedWrap.hidden = true;
-        el.pinnedGrid.innerHTML = "";
-      }
-    }
-    renderGrid(rest, el.grid);
+    renderGrid(list, el.grid);
     if (el.allTitle) el.allTitle.innerHTML = '<span class="sec-bar"></span>' + (state.status === "bad" ? "异常服务" : (state.status === "ok" ? "在线服务" : "全部服务"));
     renderTags();
     renderStats(list);
@@ -426,8 +407,6 @@
 
   function cacheEls() {
     el.grid = $("grid");
-    el.pinnedGrid = $("pinnedGrid");
-    el.pinnedWrap = $("pinnedWrap");
     el.allTitle = $("allTitle");
     el.stateBox = $("stateBox");
     el.stateIco = $("stateIco");
