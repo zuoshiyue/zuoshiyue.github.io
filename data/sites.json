@@ -1,10 +1,52 @@
 {
-  "generatedAt": "2026-12-14T13:03:32.193Z",
-  "checkedAt": "2026-12-14T13:03:32.193Z",
+  "generatedAt": "2026-12-14T13:18:36.057Z",
+  "checkedAt": "2026-12-14T13:18:36.057Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
   "sites": [
+    {
+      "key": "zuoshiyue/oil-price-viewer",
+      "name": "oil-price-viewer",
+      "displayName": "原油价格看板",
+      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
+      "description": "",
+      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T13:18:27Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 192,
+      "checkedAt": "2026-12-14T13:18:36.057Z"
+    },
+    {
+      "key": "zuoshiyue/gold-price-viewer",
+      "name": "gold-price-viewer",
+      "displayName": "黄金价格看板",
+      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
+      "description": "",
+      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T13:03:45Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 188,
+      "checkedAt": "2026-12-14T13:18:36.057Z"
+    },
     {
       "key": "zuoshiyue/trending-radar",
       "name": "trending-radar",
@@ -23,50 +65,8 @@
       "pushedAt": "2026-12-14T13:03:28Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 121,
-      "checkedAt": "2026-12-14T13:03:32.193Z"
-    },
-    {
-      "key": "zuoshiyue/oil-price-viewer",
-      "name": "oil-price-viewer",
-      "displayName": "原油价格看板",
-      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
-      "description": "",
-      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-14T13:03:22Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 113,
-      "checkedAt": "2026-12-14T13:03:32.193Z"
-    },
-    {
-      "key": "zuoshiyue/gold-price-viewer",
-      "name": "gold-price-viewer",
-      "displayName": "黄金价格看板",
-      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
-      "description": "",
-      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-14T12:48:38Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 121,
-      "checkedAt": "2026-12-14T13:03:32.193Z"
+      "latencyMs": 167,
+      "checkedAt": "2026-12-14T13:18:36.057Z"
     }
   ]
 }
