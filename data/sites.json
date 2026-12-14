@@ -1,10 +1,31 @@
 {
-  "generatedAt": "2026-12-14T11:03:11.394Z",
-  "checkedAt": "2026-12-14T11:03:11.394Z",
+  "generatedAt": "2026-12-14T11:18:17.047Z",
+  "checkedAt": "2026-12-14T11:18:17.047Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
   "sites": [
+    {
+      "key": "zuoshiyue/trending-radar",
+      "name": "trending-radar",
+      "displayName": "热榜雷达",
+      "url": "https://zuoshiyue.github.io/trending-radar/",
+      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
+      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
+      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "资讯",
+        "每日更新"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T11:18:15Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 256,
+      "checkedAt": "2026-12-14T11:18:17.047Z"
+    },
     {
       "key": "zuoshiyue/oil-price-viewer",
       "name": "oil-price-viewer",
@@ -20,11 +41,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T11:02:55Z",
+      "pushedAt": "2026-12-14T11:18:10Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 138,
-      "checkedAt": "2026-12-14T11:03:11.394Z"
+      "latencyMs": 112,
+      "checkedAt": "2026-12-14T11:18:17.047Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -41,32 +62,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T10:48:17Z",
+      "pushedAt": "2026-12-14T11:03:22Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 131,
-      "checkedAt": "2026-12-14T11:03:11.394Z"
-    },
-    {
-      "key": "zuoshiyue/trending-radar",
-      "name": "trending-radar",
-      "displayName": "热榜雷达",
-      "url": "https://zuoshiyue.github.io/trending-radar/",
-      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
-      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
-      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "资讯",
-        "每日更新"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-14T10:48:09Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 242,
-      "checkedAt": "2026-12-14T11:03:11.394Z"
+      "latencyMs": 54,
+      "checkedAt": "2026-12-14T11:18:17.047Z"
     }
   ]
 }
