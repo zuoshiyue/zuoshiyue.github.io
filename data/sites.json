@@ -1,32 +1,10 @@
 {
-  "generatedAt": "2026-12-14T02:16:06.478Z",
-  "checkedAt": "2026-12-14T02:16:06.478Z",
+  "generatedAt": "2026-12-14T02:35:53.487Z",
+  "checkedAt": "2026-12-14T02:35:53.487Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
   "sites": [
-    {
-      "key": "zuoshiyue/trending-radar",
-      "name": "trending-radar",
-      "displayName": "热榜雷达",
-      "url": "https://zuoshiyue.github.io/trending-radar/",
-      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
-      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
-      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "资讯",
-        "每日更新"
-      ],
-      "pinned": true,
-      "origin": "pages",
-      "pushedAt": "2026-12-13T17:48:14Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 138,
-      "checkedAt": "2026-12-14T02:16:06.478Z"
-    },
     {
       "key": "zuoshiyue/oil-price-viewer",
       "name": "oil-price-viewer",
@@ -41,13 +19,33 @@
         "行情",
         "工具"
       ],
-      "pinned": false,
       "origin": "pages",
       "pushedAt": "2026-12-13T23:55:19Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 134,
-      "checkedAt": "2026-12-14T02:16:06.478Z"
+      "latencyMs": 164,
+      "checkedAt": "2026-12-14T02:35:53.487Z"
+    },
+    {
+      "key": "zuoshiyue/trending-radar",
+      "name": "trending-radar",
+      "displayName": "热榜雷达",
+      "url": "https://zuoshiyue.github.io/trending-radar/",
+      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
+      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
+      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "资讯",
+        "每日更新"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-13T17:48:14Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 122,
+      "checkedAt": "2026-12-14T02:35:53.487Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -63,13 +61,12 @@
         "行情",
         "工具"
       ],
-      "pinned": false,
       "origin": "pages",
       "pushedAt": "2026-12-13T13:40:07Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 158,
-      "checkedAt": "2026-12-14T02:16:06.478Z"
+      "latencyMs": 106,
+      "checkedAt": "2026-12-14T02:35:53.487Z"
     }
   ]
 }
