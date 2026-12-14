@@ -1,31 +1,10 @@
 {
-  "generatedAt": "2026-12-14T08:11:56.805Z",
-  "checkedAt": "2026-12-14T08:11:56.805Z",
+  "generatedAt": "2026-12-14T08:17:09.809Z",
+  "checkedAt": "2026-12-14T08:17:09.809Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
   "sites": [
-    {
-      "key": "zuoshiyue/gold-price-viewer",
-      "name": "gold-price-viewer",
-      "displayName": "黄金价格看板",
-      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
-      "description": "",
-      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-14T08:11:51Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 112,
-      "checkedAt": "2026-12-14T08:11:56.805Z"
-    },
     {
       "key": "zuoshiyue/oil-price-viewer",
       "name": "oil-price-viewer",
@@ -41,11 +20,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T08:11:45Z",
+      "pushedAt": "2026-12-14T08:16:58Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 105,
-      "checkedAt": "2026-12-14T08:11:56.805Z"
+      "latencyMs": 149,
+      "checkedAt": "2026-12-14T08:17:09.809Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -62,11 +41,32 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-14T08:11:38Z",
+      "pushedAt": "2026-12-14T08:16:52Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 109,
-      "checkedAt": "2026-12-14T08:11:56.805Z"
+      "latencyMs": 135,
+      "checkedAt": "2026-12-14T08:17:09.809Z"
+    },
+    {
+      "key": "zuoshiyue/gold-price-viewer",
+      "name": "gold-price-viewer",
+      "displayName": "黄金价格看板",
+      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
+      "description": "",
+      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-14T08:16:47Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 125,
+      "checkedAt": "2026-12-14T08:17:09.809Z"
     }
   ]
 }
