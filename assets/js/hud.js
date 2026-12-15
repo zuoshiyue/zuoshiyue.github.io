@@ -110,6 +110,20 @@
         if (!j || typeof j.latitude !== "number") throw new Error("备用 ip 定位失败");
         return { lat: j.latitude, lon: j.longitude, city: j.city || j.region || "当前位置", auto: true };
       });
+    }).then(localize);
+  }
+
+  function hasCJK(s) {
+    return /[\u4e00-\u9fa5]/.test(String(s || ""));
+  }
+
+  /* IP 接口给的是英文地名，借地理编码接口换成中文显示名 */
+  function localize(loc) {
+    if (!loc || !loc.city) return Promise.resolve(loc);
+    return geoLoc(loc.city).then(function (g) {
+      return { lat: loc.lat, lon: loc.lon, city: g.city, auto: loc.auto };
+    }).catch(function () {
+      return loc;
     });
   }
 
@@ -165,7 +179,16 @@
       if (!cached.auto) return Promise.resolve(cached);
       /* 时区猜出来的位置只当临时值，很快会再试真实定位 */
       var ttl = cached.approx ? GEO_TTL / 12 : GEO_TTL;
-      if (Date.now() - (cached.at || 0) < ttl) return Promise.resolve(cached);
+      if (Date.now() - (cached.at || 0) < ttl) {
+        /* 老缓存里可能是英文地名，顺手换成中文 */
+        if (!hasCJK(cached.city)) {
+          return localize(cached).then(function (loc) {
+            saveLoc(loc);
+            return loc;
+          });
+        }
+        return Promise.resolve(cached);
+      }
       return ipLoc()
         .then(function (loc) { saveLoc(loc); return loc; })
         .catch(function () { return cached; });
