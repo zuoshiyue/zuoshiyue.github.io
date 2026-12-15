@@ -22,7 +22,7 @@ await cp(resolve(ROOT, "data"), resolve(OUT, "data"), { recursive: true });
 await writeFile(resolve(OUT, ".nojekyll"), "", "utf8");
 await writeFile(
   resolve(OUT, "404.html"),
-  "<!doctype html><meta charset=\"utf-8\"><meta http-equiv=\"refresh\" content=\"0; url=./\"><title>服务总台</title><p>跳回 <a href=\"./\">服务总台</a>…",
+  "<!doctype html><meta charset=\"utf-8\"><meta http-equiv=\"refresh\" content=\"0; url=./\"><title>星图</title><p>跳回 <a href=\"./\">星图</a>…",
   "utf8"
 );
 

@@ -1,4 +1,4 @@
-/* 服务总台 · 前端逻辑（极简卡片导航） */
+/* 星图 · Atlas · 前端逻辑（极简卡片导航） */
 (function () {
   "use strict";
 
@@ -98,7 +98,7 @@
     if (!el.footMeta) return;
     var n = (meta && meta.count) || sites.length;
     var when = fmtClock(meta && meta.checkedAt);
-    el.footMeta.textContent = "zuoshiyue · GitHub Pages 导航 · " + n + " 个服务" + (when ? " · 更新于 " + when : "");
+    el.footMeta.textContent = "zuoshiyue · 星图 · " + n + " 个服务" + (when ? " · 更新于 " + when : "");
   }
 
   function load() {

@@ -1,6 +1,6 @@
-# 服务总台 · Hub
+# 星图 · Atlas
 
-zuoshiyue 的个人服务导航台，托管在 GitHub Pages 根域名：<https://zuoshiyue.github.io/>
+zuoshiyue 的个人星图，托管在 GitHub Pages 根域名：<https://zuoshiyue.github.io/>
 
 ## 它做什么
 
