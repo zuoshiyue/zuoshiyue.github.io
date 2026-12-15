@@ -10,6 +10,7 @@
 
   var el = {};
   var city = null;        /* { lat, lon, name, tz } */
+  var pinnedCity = "";     /* 站点配置里指定的固定城市 */
   var wx = null;          /* 最近一次天气数据 */
   var wxTimer = null;
   var searchTimer = null;
@@ -575,11 +576,24 @@
     loadWeather(c);
   }
 
-  /* 定位顺序：本地存的 → IP 粗定位 → 默认城市 */
+  /* 定位顺序：本地存的 → 配置固定城市 → IP 粗定位 → 默认城市 */
   function resolveCity() {
     var saved = store(CITY_KEY);
     if (saved && typeof saved.lat === "number" && typeof saved.lon === "number") {
-      setCity({ lat: saved.lat, lon: saved.lon, name: saved.name || "已选城市", tz: saved.tz }, false);
+      var nm = saved.name || "已选城市";
+      setCity({ lat: saved.lat, lon: saved.lon, name: nm, tz: saved.tz }, false);
+      /* 老缓存里可能是英文地名，顺手换成中文 */
+      localizeCity(nm).then(function (zh) {
+        if (zh && zh !== nm && city && city.name === nm) {
+          city.name = zh;
+          if (el.ckCityName) el.ckCityName.textContent = zh;
+        }
+      });
+      return;
+    }
+    /* 站点配置里写了固定城市就优先用它 */
+    if (pinnedCity) {
+      usePinned();
       return;
     }
     if (el.ckCityName) el.ckCityName.textContent = "定位中…";
@@ -592,8 +606,13 @@
             return c;
           });
       })
-      .then(function (c) { setCity(c, true); })
+      .then(function (c) {
+        /* 异步定位期间配置可能才到，配置城市优先 */
+        if (pinnedCity && !manualCity()) { usePinned(); return; }
+        setCity(c, true);
+      })
       .catch(function () {
+        if (pinnedCity && !manualCity()) { usePinned(); return; }
         setCity({ lat: DEFAULT_CITY.lat, lon: DEFAULT_CITY.lon, name: DEFAULT_CITY.name, tz: "Asia/Shanghai" }, true);
       });
   }
@@ -631,6 +650,31 @@
       .catch(function () { return name; });
   }
 
+  /* 城市名 → 坐标（Open-Meteo 地理编码，免密钥） */
+  function geocodeCity(q) {
+    return fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(q) + "&count=1&language=zh&format=json", { cache: "no-cache" })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var c = (j && j.results) ? j.results[0] : null;
+        if (!c) throw new Error("没找到这个地名");
+        return { lat: c.latitude, lon: c.longitude, name: c.name, tz: c.timezone };
+      });
+  }
+
+  /* 访客手动选过的城市（手动选择优先于站点默认城市） */
+  function manualCity() {
+    var saved = store(CITY_KEY);
+    return saved && saved.manual ? saved : null;
+  }
+
+  /* 用配置里的固定城市 */
+  function usePinned() {
+    if (!pinnedCity) return;
+    geocodeCity(pinnedCity).then(function (c) {
+      setCity(c, false);
+    }).catch(function () { /* 查不到就保持当前城市 */ });
+  }
+
   /* 反查地名（BigDataCloud 免密钥，浏览器直连） */
   function reverseName(lat, lon) {
     return fetch("https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=" + lat + "&longitude=" + lon + "&localityLanguage=zh", { cache: "no-cache" })
@@ -648,7 +692,7 @@
     navigator.geolocation.getCurrentPosition(function (pos) {
       var lat = pos.coords.latitude, lon = pos.coords.longitude;
       reverseName(lat, lon).then(function (name) {
-        setCity({ lat: lat, lon: lon, name: name || "当前位置", tz: "Asia/Shanghai" }, true);
+        setCity({ lat: lat, lon: lon, name: name || "当前位置", tz: "Asia/Shanghai", manual: true }, true);
         if (el.ckLocate) el.ckLocate.textContent = "定位";
         closeSearch();
       });
@@ -677,7 +721,7 @@
           Array.prototype.forEach.call(buttons, function (b) {
             b.addEventListener("click", function () {
               var c = list[parseInt(b.getAttribute("data-i"), 10)];
-              setCity({ lat: c.latitude, lon: c.longitude, name: c.name, tz: c.timezone }, true);
+              setCity({ lat: c.latitude, lon: c.longitude, name: c.name, tz: c.timezone, manual: true }, true);
               if (el.ckSearchInput) el.ckSearchInput.value = "";
               if (el.ckResults) el.ckResults.innerHTML = "";
               closeSearch();
@@ -767,6 +811,16 @@
       });
     }
     if (el.ckLocate) el.ckLocate.addEventListener("click", locateMe);
+
+    /* 清单加载完才知道站点有没有配固定城市 */
+    document.addEventListener("atlas:data", function (e) {
+      var json = (e && e.detail) || {};
+      var pin = (json.weather && json.weather.city) || "";
+      if (!pin) return;
+      pinnedCity = pin;
+      if (manualCity()) return;   /* 访客自己选过城市就不动 */
+      usePinned();
+    });
     if (el.ckRefresh) el.ckRefresh.addEventListener("click", function () {
       if (!city) return;
       store(WX_KEY, null);
