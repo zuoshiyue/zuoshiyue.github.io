@@ -13,6 +13,11 @@
       "desc": "日常刷一刷的站点"
     },
     {
+      "id": "airport",
+      "name": "机场",
+      "desc": "网络加速服务的官方入口与域名公告"
+    },
+    {
       "id": "ark",
       "name": "游戏 · 明日方舟",
       "desc": "关卡速查、性价比计算与作业站"
@@ -111,6 +116,32 @@
         "汽车",
         "资讯",
         "行情"
+      ]
+    },
+    {
+      "name": "nicecloud",
+      "url": "https://ncink.cc/",
+      "displayName": "NiceCloud",
+      "description": "NiceCloud 官方入口导航，汇总多个可用访问地址并即时检测响应耗时。",
+      "category": "airport",
+      "order": 1,
+      "tags": [
+        "机场",
+        "网络",
+        "入口导航"
+      ]
+    },
+    {
+      "name": "csyx",
+      "url": "https://xn--fhqsm53fg79h.com/",
+      "displayName": "冲上云霄",
+      "description": "冲上云霄网络加速的入口与域名公告页，含控制面板、备用导航地址与官方 TG 群。",
+      "category": "airport",
+      "order": 2,
+      "tags": [
+        "机场",
+        "网络",
+        "加速"
       ]
     },
     {
