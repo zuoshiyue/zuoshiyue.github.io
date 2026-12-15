@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:45:17.251Z",
-  "checkedAt": "2026-12-15T07:45:17.251Z",
+  "generatedAt": "2026-12-15T07:48:08.848Z",
+  "checkedAt": "2026-12-15T07:48:08.848Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 14,
@@ -48,8 +48,8 @@
       "pushedAt": "2026-12-15T07:35:56Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 275,
-      "checkedAt": "2026-12-15T07:45:17.251Z"
+      "latencyMs": 136,
+      "checkedAt": "2026-12-15T07:48:08.848Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -72,8 +72,8 @@
       "pushedAt": "2026-12-15T07:35:36Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 279,
-      "checkedAt": "2026-12-15T07:45:17.251Z"
+      "latencyMs": 132,
+      "checkedAt": "2026-12-15T07:48:08.848Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -96,8 +96,8 @@
       "pushedAt": "2026-12-15T07:33:08Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 124,
-      "checkedAt": "2026-12-15T07:45:17.251Z"
+      "latencyMs": 114,
+      "checkedAt": "2026-12-15T07:48:08.848Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -120,8 +120,8 @@
       "pushedAt": "2026-12-15T04:00:32Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 131,
-      "checkedAt": "2026-12-15T07:45:17.251Z"
+      "latencyMs": 118,
+      "checkedAt": "2026-12-15T07:48:08.848Z"
     },
     {
       "key": "extra:bilibili",
@@ -145,8 +145,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1262,
-      "checkedAt": "2026-12-15T07:45:17.251Z",
+      "latencyMs": 1533,
+      "checkedAt": "2026-12-15T07:48:08.848Z",
       "finalUrl": "https://www.bilibili.com/zh-Hans"
     },
     {
@@ -195,9 +195,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1570,
-      "checkedAt": "2026-12-15T07:45:17.251Z",
-      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__67085088-c08d-4c5a-9980-aba27263deeb&verifyMsg="
+      "latencyMs": 1949,
+      "checkedAt": "2026-12-15T07:48:08.848Z",
+      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__e463cc30-5170-4916-bf2b-d1ae20041dc0&verifyMsg="
     },
     {
       "key": "extra:dongchedi",
@@ -221,8 +221,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1051,
-      "checkedAt": "2026-12-15T07:45:17.251Z"
+      "latencyMs": 1482,
+      "checkedAt": "2026-12-15T07:48:08.848Z"
     },
     {
       "key": "extra:ark-yituliu",
@@ -246,8 +246,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1093,
-      "checkedAt": "2026-12-15T07:45:17.251Z"
+      "latencyMs": 1126,
+      "checkedAt": "2026-12-15T07:48:08.848Z"
     },
     {
       "key": "extra:prts-plus",
@@ -271,8 +271,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1067,
-      "checkedAt": "2026-12-15T07:45:17.251Z"
+      "latencyMs": 1032,
+      "checkedAt": "2026-12-15T07:48:08.848Z"
     },
     {
       "key": "extra:icy-veins",
@@ -346,8 +346,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1399,
-      "checkedAt": "2026-12-15T07:45:17.251Z",
+      "latencyMs": 776,
+      "checkedAt": "2026-12-15T07:48:08.848Z",
       "finalUrl": "http://wowbeacon.cn/"
     },
     {
