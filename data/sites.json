@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T07:51:07.534Z",
-  "checkedAt": "2026-12-15T07:51:07.534Z",
+  "generatedAt": "2026-12-15T07:55:10.249Z",
+  "checkedAt": "2026-12-15T07:55:10.249Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
-  "count": 16,
+  "count": 17,
   "categories": [
     {
       "id": "self",
@@ -33,30 +33,6 @@
   ],
   "sites": [
     {
-      "key": "zuoshiyue/oil-price-viewer",
-      "name": "oil-price-viewer",
-      "displayName": "油价看板",
-      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
-      "description": "",
-      "note": "发改委 92／95／98／0 号挂牌价，含 31 省对比、阶梯走势与 Brent 原油叠加对照。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "category": "self",
-      "order": 0,
-      "skipCheck": false,
-      "origin": "pages",
-      "pushedAt": "2026-12-15T07:50:58Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 121,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
-    },
-    {
       "key": "zuoshiyue/trending-radar",
       "name": "trending-radar",
       "displayName": "热榜雷达",
@@ -74,11 +50,11 @@
       "order": 0,
       "skipCheck": false,
       "origin": "pages",
-      "pushedAt": "2026-12-15T07:50:31Z",
+      "pushedAt": "2026-12-15T05:17:58Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 129,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
+      "latencyMs": 3135,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -98,11 +74,35 @@
       "order": 0,
       "skipCheck": false,
       "origin": "pages",
-      "pushedAt": "2026-12-15T07:48:04Z",
+      "pushedAt": "2026-12-15T04:25:45Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 113,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
+      "latencyMs": 3372,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
+    },
+    {
+      "key": "zuoshiyue/oil-price-viewer",
+      "name": "oil-price-viewer",
+      "displayName": "油价看板",
+      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
+      "description": "",
+      "note": "发改委 92／95／98／0 号挂牌价，含 31 省对比、阶梯走势与 Brent 原油叠加对照。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "category": "self",
+      "order": 0,
+      "skipCheck": false,
+      "origin": "pages",
+      "pushedAt": "2026-12-15T04:25:34Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 4845,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -125,8 +125,8 @@
       "pushedAt": "2026-12-15T04:00:32Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 139,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
+      "latencyMs": 5339,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
     },
     {
       "key": "extra:bilibili",
@@ -150,9 +150,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1048,
-      "checkedAt": "2026-12-15T07:51:07.534Z",
-      "finalUrl": "https://www.bilibili.com/zh-Hans"
+      "latencyMs": 156,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
     },
     {
       "key": "extra:weibo-hot",
@@ -200,9 +199,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1284,
-      "checkedAt": "2026-12-15T07:51:07.534Z",
-      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__4bcd091e-1c7c-43d2-83ca-7bcc5bd0c91e&verifyMsg="
+      "latencyMs": 171,
+      "checkedAt": "2026-12-15T07:55:10.249Z",
+      "finalUrl": "https://www.xiaohongshu.com/login?redirectPath=http%3A%2F%2Fwww.xiaohongshu.com%2Fexplore%3Flanguage%3Dzh-CN%26exSource%3Dnull"
     },
     {
       "key": "extra:dongchedi",
@@ -226,8 +225,33 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1010,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
+      "latencyMs": 2525,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
+    },
+    {
+      "key": "extra:tophub-ent",
+      "name": "tophub-ent",
+      "displayName": "今日热榜 · 娱乐",
+      "url": "https://tophub.today/c/ent",
+      "repoUrl": "",
+      "description": "今日热榜的娱乐分类，聚合抖音、B 站、豆瓣、虎扑等平台的热榜，一页看全娱乐热点。",
+      "note": "今日热榜的娱乐分类，聚合抖音、B 站、豆瓣、虎扑等平台的热榜，一页看全娱乐热点。",
+      "language": "",
+      "topics": [],
+      "tags": [
+        "热榜",
+        "资讯",
+        "聚合"
+      ],
+      "category": "fun",
+      "order": 5,
+      "skipCheck": true,
+      "origin": "manual",
+      "pushedAt": "",
+      "status": "skipped",
+      "statusCode": 0,
+      "latencyMs": 0,
+      "checkedAt": ""
     },
     {
       "key": "extra:nicecloud",
@@ -251,8 +275,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 925,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
+      "latencyMs": 2844,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
     },
     {
       "key": "extra:csyx",
@@ -276,8 +300,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 182,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
+      "latencyMs": 4050,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
     },
     {
       "key": "extra:ark-yituliu",
@@ -301,8 +325,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1058,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
+      "latencyMs": 161,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
     },
     {
       "key": "extra:prts-plus",
@@ -326,8 +350,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 995,
-      "checkedAt": "2026-12-15T07:51:07.534Z"
+      "latencyMs": 1372,
+      "checkedAt": "2026-12-15T07:55:10.249Z"
     },
     {
       "key": "extra:icy-veins",
@@ -401,8 +425,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 882,
-      "checkedAt": "2026-12-15T07:51:07.534Z",
+      "latencyMs": 72,
+      "checkedAt": "2026-12-15T07:55:10.249Z",
       "finalUrl": "http://wowbeacon.cn/"
     },
     {

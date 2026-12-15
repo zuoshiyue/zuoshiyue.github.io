@@ -119,6 +119,20 @@
       ]
     },
     {
+      "name": "tophub-ent",
+      "url": "https://tophub.today/c/ent",
+      "displayName": "今日热榜 · 娱乐",
+      "description": "今日热榜的娱乐分类，聚合抖音、B 站、豆瓣、虎扑等平台的热榜，一页看全娱乐热点。",
+      "category": "fun",
+      "order": 5,
+      "tags": [
+        "热榜",
+        "资讯",
+        "聚合"
+      ],
+      "skipCheck": true
+    },
+    {
       "name": "nicecloud",
       "url": "https://ncink.cc/",
       "displayName": "NiceCloud",
