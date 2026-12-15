@@ -355,6 +355,11 @@
     if (el.wxWind) el.wxWind.textContent = "--";
     if (el.wxDay) el.wxDay.textContent = "--";
     if (el.wxSpark) el.wxSpark.innerHTML = "";
+    if (el.chipTemp) el.chipTemp.textContent = "--°";
+    if (el.chipIco) {
+      el.chipIco.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14">' + ICONS.fog + "</svg>";
+      el.chipIco.className = "chip-ico";
+    }
   }
 
   /* 把天气画出来 */
@@ -369,6 +374,11 @@
       el.wxIcon.innerHTML = '<svg viewBox="0 0 24 24" width="34" height="34">' + (ICONS[meta[1]] || ICONS.cloud) + "</svg>";
       el.wxIcon.className = "wx-icon wx-" + meta[1];
     }
+    if (el.chipIco) {
+      el.chipIco.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14">' + (ICONS[meta[1]] || ICONS.cloud) + "</svg>";
+      el.chipIco.className = "chip-ico wx-" + meta[1];
+    }
+    if (el.chipTemp) el.chipTemp.textContent = Math.round(cur.temperature_2m) + "°";
     if (el.wxTemp) {
       el.wxTemp.innerHTML = Math.round(cur.temperature_2m) + "<span class=\"wx-deg\">°</span>";
     }
@@ -499,6 +509,7 @@
     var h = now.getHours(), m = now.getMinutes(), s = now.getSeconds();
     if (el.ckTime) el.ckTime.innerHTML = pad(h) + ":" + pad(m);
     if (el.ckSec) el.ckSec.textContent = pad(s);
+    if (el.chipClock) el.chipClock.textContent = pad(h) + ":" + pad(m);
     if (el.ckTz) el.ckTz.textContent = tzLabel();
     paintDial();
     paintDate(now);
@@ -574,10 +585,12 @@
     if (el.ckCityName) el.ckCityName.textContent = "定位中…";
     locateByIp()
       .then(function (c) {
-        return reverseName(c.lat, c.lon).then(function (name) {
-          c.name = name || c.name;
-          return c;
-        });
+        return reverseName(c.lat, c.lon)
+          .then(function (name) { return name ? name : localizeCity(c.name); })
+          .then(function (name) {
+            c.name = name || c.name;
+            return c;
+          });
       })
       .then(function (c) { setCity(c, true); })
       .catch(function () {
@@ -585,22 +598,37 @@
       });
   }
 
-  /* IP 粗定位：ipwho.is 被限流时换 geojs */
+  /* IP 粗定位：ipwho.is 被限流时换 geojs；两者经纬度可能是字符串 */
   function locateByIp() {
     return fetch("https://ipwho.is/", { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then(function (j) {
-        if (!j || !j.success || typeof j.latitude !== "number") throw new Error("定位失败");
-        return { lat: j.latitude, lon: j.longitude, name: j.city || "当前位置", tz: j.timezone || "Asia/Shanghai" };
+        if (!j || !j.success) throw new Error("定位失败");
+        var lat = parseFloat(j.latitude), lon = parseFloat(j.longitude);
+        if (isNaN(lat) || isNaN(lon)) throw new Error("定位失败");
+        return { lat: lat, lon: lon, name: j.city || "当前位置", tz: j.timezone || "Asia/Shanghai" };
       })
       .catch(function () {
         return fetch("https://get.geojs.io/v1/ip/geo.json", { cache: "no-cache" })
           .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
           .then(function (j) {
-            if (typeof j.latitude !== "number") throw new Error("定位失败");
-            return { lat: j.latitude, lon: j.longitude, name: j.city || "当前位置", tz: j.timezone || "Asia/Shanghai" };
+            var lat = parseFloat(j.latitude), lon = parseFloat(j.longitude);
+            if (isNaN(lat) || isNaN(lon)) throw new Error("定位失败");
+            return { lat: lat, lon: lon, name: j.city || j.region || "当前位置", tz: j.timezone || "Asia/Shanghai" };
           });
       });
+  }
+
+  /* 把英文地名换成中文：先走 Open-Meteo 地理编码 */
+  function localizeCity(name) {
+    if (!name || !/[\x00-\x7F]+/.test(name)) return Promise.resolve(name);
+    return fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(name) + "&count=1&language=zh&format=json", { cache: "no-cache" })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var list = (j && j.results) ? j.results : [];
+        return list.length ? list[0].name : name;
+      })
+      .catch(function () { return name; });
   }
 
   /* 反查地名（BigDataCloud 免密钥，浏览器直连） */
@@ -713,7 +741,12 @@
       wxSunrise: $("wxSunrise"),
       wxSunset: $("wxSunset"),
       wxSunFill: $("wxSunFill"),
-      wxSpark: $("wxSpark")
+      wxSpark: $("wxSpark"),
+      chipIco: $("chipIco"),
+      chipTemp: $("chipTemp"),
+      chipClock: $("chipClock"),
+      ckAuto: $("ckAuto"),
+      ckRefresh: $("ckRefresh")
     };
 
     buildDial();
@@ -734,6 +767,35 @@
       });
     }
     if (el.ckLocate) el.ckLocate.addEventListener("click", locateMe);
+    if (el.ckRefresh) el.ckRefresh.addEventListener("click", function () {
+      if (!city) return;
+      store(WX_KEY, null);
+      paintWeatherLoading();
+      refreshWeather(city);
+      toast("天气已刷新");
+    });
+    if (el.ckAuto) el.ckAuto.addEventListener("click", function () {
+      if (el.ckAuto) el.ckAuto.textContent = "定位中…";
+      locateByIp()
+        .then(function (c) {
+          return reverseName(c.lat, c.lon)
+            .then(function (name) { return name ? name : localizeCity(c.name); })
+            .then(function (name) {
+              c.name = name || c.name;
+              return c;
+            });
+        })
+        .then(function (c) {
+          setCity(c, true);
+          if (el.ckAuto) el.ckAuto.textContent = "自动定位";
+          closeSearch();
+          toast("已切换到 " + c.name);
+        })
+        .catch(function (err) {
+          if (el.ckAuto) el.ckAuto.textContent = "自动定位";
+          toast("自动定位失败：" + ((err && err.message) || "未知错误"));
+        });
+    });
     document.addEventListener("click", function (e) {
       if (!el.ckSearch || el.ckSearch.hidden) return;
       if (el.ckSearch.contains(e.target) || (el.ckCityBtn && el.ckCityBtn.contains(e.target))) return;

@@ -36,6 +36,12 @@
     </a>
 
     <div class="topbar-actions">
+      <span class="hud-chip" title="本地时间与当前天气">
+        <span class="chip-ico" id="chipIco"></span>
+        <span class="chip-temp mono" id="chipTemp">--°</span>
+        <span class="chip-sep" aria-hidden="true"></span>
+        <span class="chip-clock mono" id="chipClock">--:--</span>
+      </span>
       <a class="ghost-btn" href="https://github.com/zuoshiyue" target="_blank" rel="noopener">GitHub</a>
       <button id="themeBtn" class="icon-btn" type="button" title="切换主题（T）" aria-label="切换主题">
         <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -62,6 +68,10 @@
         <div class="ck-search" id="ckSearch" hidden>
           <input class="ck-search-input" id="ckSearchInput" type="search" placeholder="搜索城市：上海 / Shanghai" autocomplete="off" aria-label="搜索城市">
           <ul class="ck-results" id="ckResults"></ul>
+          <div class="ck-search-foot">
+            <button class="ck-mini" id="ckAuto" type="button">自动定位</button>
+            <button class="ck-mini" id="ckRefresh" type="button">刷新天气</button>
+          </div>
         </div>
       </div>
 

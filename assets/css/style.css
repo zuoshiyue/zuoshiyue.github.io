@@ -378,3 +378,31 @@ html[data-theme="light"] .wx-snow,html[data-theme="light"] .wx-sleet{color:#3f9a
   .wx-sun{justify-content:center}
   .wx-spark{display:none}
 }
+
+/* ── 顶栏迷你读数 ───────────────────────── */
+.hud-chip{
+  display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 11px;
+  border-radius:999px;border:1px solid var(--line);background:var(--panel-2);
+  font-size:12px;color:var(--dim);white-space:nowrap;
+}
+.chip-ico{display:inline-flex;align-items:center;color:var(--dim)}
+.chip-ico svg{width:14px;height:14px;display:block}
+.chip-temp{font-size:12px;color:var(--text)}
+.chip-sep{width:1px;height:12px;background:var(--line-strong)}
+.chip-clock{font-size:12px;color:var(--dim);letter-spacing:.3px}
+
+/* ── 城市弹层底部操作 ─────────────────── */
+.ck-search-foot{display:flex;gap:6px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.ck-mini{
+  flex:1;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);
+  font-size:11.5px;color:var(--dim);cursor:pointer;transition:all .2s var(--ease);
+}
+.ck-mini:hover{color:var(--text);border-color:var(--line-strong);background:var(--panel)}
+
+@media (max-width:720px){
+  .hud-chip{height:28px;padding:0 9px;gap:6px}
+  .chip-temp,.chip-clock{font-size:11.5px}
+}
+@media (max-width:380px){
+  .hud-chip .chip-sep{display:none}
+}
