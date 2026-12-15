@@ -216,6 +216,7 @@ async function main() {
     owner: OWNER,
     hub: "https://" + OWNER + ".github.io/",
     count: candidates.length,
+    weather: config.weather && config.weather.city ? { city: config.weather.city } : {},
     categories: categories.map((c) => ({ id: c.id, name: c.name, desc: c.desc || "" })),
     sites: candidates
   };

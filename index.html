@@ -36,6 +36,29 @@
     </a>
 
     <div class="topbar-actions">
+      <div class="hud" id="hud">
+        <button class="hud-wx" id="wxBtn" type="button" aria-label="天气与城市设置" title="点击切换城市">
+          <span class="wx-ico" id="wxIco"></span>
+          <span class="wx-temp mono" id="wxTemp">--&deg;</span>
+          <span class="wx-meta">
+            <span class="wx-desc" id="wxDesc">定位中</span>
+            <span class="wx-city" id="wxCity"></span>
+          </span>
+        </button>
+        <span class="hud-sep" aria-hidden="true"></span>
+        <span class="hud-clock">
+          <span class="clock-time mono"><span id="tH">--</span><span class="sep">:</span><span id="tM">--</span><span class="sep">:</span><span id="tS">--</span></span>
+          <span class="clock-date" id="tDate"></span>
+        </span>
+        <div class="hud-pop" id="hudPop" aria-hidden="true">
+          <input class="hud-pop-input" id="cityInput" type="search" placeholder="搜索城市，如 上海" autocomplete="off" aria-label="搜索城市">
+          <div class="hud-pop-list" id="cityList"></div>
+          <div class="hud-pop-actions">
+            <button class="hud-pop-btn" id="cityAuto" type="button">自动定位</button>
+            <button class="hud-pop-btn" id="wxRefresh" type="button">刷新天气</button>
+          </div>
+        </div>
+      </div>
       <a class="ghost-btn" href="https://github.com/zuoshiyue" target="_blank" rel="noopener">GitHub</a>
       <button id="themeBtn" class="icon-btn" type="button" title="切换主题（T）" aria-label="切换主题">
         <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -69,5 +92,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="assets/js/app.js"></script>
+<script src="assets/js/hud.js"></script>
 </body>
 </html>

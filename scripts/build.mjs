@@ -16,6 +16,7 @@ const stamp = new Date().toISOString().replace(/[^0-9]/g, "").slice(0, 14);
 let html = await readFile(resolve(ROOT, "index.html"), "utf8");
 html = html.split('href="assets/css/style.css"').join('href="assets/css/style.css?v=' + stamp + '"');
 html = html.split('src="assets/js/app.js"').join('src="assets/js/app.js?v=' + stamp + '"');
+html = html.split('src="assets/js/hud.js"').join('src="assets/js/hud.js?v=' + stamp + '"');
 await writeFile(resolve(OUT, "index.html"), html, "utf8");
 await cp(resolve(ROOT, "assets"), resolve(OUT, "assets"), { recursive: true });
 await cp(resolve(ROOT, "data"), resolve(OUT, "data"), { recursive: true });

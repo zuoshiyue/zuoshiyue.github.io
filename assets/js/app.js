@@ -186,6 +186,9 @@
         hideState();
         render(sites);
         paintFoot(json);
+        try {
+          document.dispatchEvent(new CustomEvent("atlas:data", { detail: json }));
+        } catch (e) { /* 顶栏 HUD 收不到就用默认定位 */ }
       })
       .catch(function (err) {
         if (el.grid) el.grid.innerHTML = "";
