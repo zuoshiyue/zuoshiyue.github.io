@@ -185,12 +185,25 @@
       ]
     },
     {
+      "name": "wow-armory",
+      "url": "https://wow.blizzard.cn/worldsoul/armory/#/",
+      "displayName": "暴雪英雄榜",
+      "description": "暴雪官网《魔兽世界》英雄榜，查角色、装备、成就与属性，可按游戏版本切换。",
+      "category": "wow",
+      "order": 1,
+      "tags": [
+        "魔兽世界",
+        "官方",
+        "角色装备"
+      ]
+    },
+    {
       "name": "icy-veins",
       "url": "https://www.icy-veins.com/wow/",
       "displayName": "Icy Veins 魔兽攻略",
       "description": "国际魔兽攻略站：职业天赋、专精、装备、团队副本与升级路线。",
       "category": "wow",
-      "order": 1,
+      "order": 2,
       "tags": [
         "魔兽世界",
         "攻略",
@@ -204,7 +217,7 @@
       "displayName": "Wowhead 魔兽Wiki",
       "description": "魔兽世界中文数据库：装备、天赋、任务、配方与副本掉落全量查询。",
       "category": "wow",
-      "order": 2,
+      "order": 3,
       "tags": [
         "魔兽世界",
         "数据库",
@@ -218,7 +231,7 @@
       "displayName": "奇闻之境解谜台",
       "description": "魔兽「奇闻之境」中文解谜工作台，录入游戏盘面即可算出摆法、点击位置与路线。",
       "category": "wow",
-      "order": 3,
+      "order": 4,
       "tags": [
         "魔兽世界",
         "解谜",
@@ -231,7 +244,7 @@
       "displayName": "NGA 魔兽版",
       "description": "艾泽拉斯国家地理 · NGA 玩家社区的魔兽世界版面，职业攻略、插件与组队讨论。",
       "category": "wow",
-      "order": 4,
+      "order": 5,
       "tags": [
         "魔兽世界",
         "论坛",
