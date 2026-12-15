@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T02:18:25.820Z",
-  "checkedAt": "2026-12-15T02:18:25.820Z",
+  "generatedAt": "2026-12-15T02:33:26.070Z",
+  "checkedAt": "2026-12-15T02:33:26.070Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
@@ -20,11 +20,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-15T02:03:37Z",
+      "pushedAt": "2026-12-15T02:18:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 358,
-      "checkedAt": "2026-12-15T02:18:25.820Z"
+      "latencyMs": 177,
+      "checkedAt": "2026-12-15T02:33:26.070Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -41,11 +41,11 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-15T02:03:22Z",
+      "pushedAt": "2026-12-15T02:18:28Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 161,
-      "checkedAt": "2026-12-15T02:18:25.820Z"
+      "latencyMs": 164,
+      "checkedAt": "2026-12-15T02:33:26.070Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -65,8 +65,8 @@
       "pushedAt": "2026-12-15T02:03:16Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 200,
-      "checkedAt": "2026-12-15T02:18:25.820Z"
+      "latencyMs": 191,
+      "checkedAt": "2026-12-15T02:33:26.070Z"
     }
   ]
 }
