@@ -36,29 +36,6 @@
     </a>
 
     <div class="topbar-actions">
-      <div class="hud" id="hud">
-        <button class="hud-wx" id="wxBtn" type="button" aria-label="天气与城市设置" title="点击切换城市">
-          <span class="wx-ico" id="wxIco"></span>
-          <span class="wx-temp mono" id="wxTemp">--&deg;</span>
-          <span class="wx-meta">
-            <span class="wx-desc" id="wxDesc">定位中</span>
-            <span class="wx-city" id="wxCity"></span>
-          </span>
-        </button>
-        <span class="hud-sep" aria-hidden="true"></span>
-        <span class="hud-clock">
-          <span class="clock-time mono"><span id="tH">--</span><span class="sep">:</span><span id="tM">--</span><span class="sep">:</span><span id="tS">--</span></span>
-          <span class="clock-date" id="tDate"></span>
-        </span>
-        <div class="hud-pop" id="hudPop" aria-hidden="true">
-          <input class="hud-pop-input" id="cityInput" type="search" placeholder="搜索城市，如 上海" autocomplete="off" aria-label="搜索城市">
-          <div class="hud-pop-list" id="cityList"></div>
-          <div class="hud-pop-actions">
-            <button class="hud-pop-btn" id="cityAuto" type="button">自动定位</button>
-            <button class="hud-pop-btn" id="wxRefresh" type="button">刷新天气</button>
-          </div>
-        </div>
-      </div>
       <a class="ghost-btn" href="https://github.com/zuoshiyue" target="_blank" rel="noopener">GitHub</a>
       <button id="themeBtn" class="icon-btn" type="button" title="切换主题（T）" aria-label="切换主题">
         <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -69,6 +46,57 @@
 </header>
 
 <main>
+  <section class="wrap cockpit-wrap">
+    <div class="cockpit">
+      <div class="ck-date">
+        <p class="ck-greet" id="ckGreet">你好</p>
+        <p class="ck-date-main" id="ckDateMain">加载中…</p>
+        <p class="ck-date-sub" id="ckDateSub">—</p>
+        <div class="ck-city-row">
+          <button class="ck-city" id="ckCityBtn" type="button" aria-expanded="false" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M12 21.2s7-6.3 7-11.1a7 7 0 1 0-14 0c0 4.8 7 11.1 7 11.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <span id="ckCityName">定位中…</span>
+          </button>
+          <button class="ck-locate" id="ckLocate" type="button" title="用当前位置重新定位">定位</button>
+        </div>
+        <div class="ck-search" id="ckSearch" hidden>
+          <input class="ck-search-input" id="ckSearchInput" type="search" placeholder="搜索城市：上海 / Shanghai" autocomplete="off" aria-label="搜索城市">
+          <ul class="ck-results" id="ckResults"></ul>
+        </div>
+      </div>
+
+      <div class="ck-dial-wrap">
+        <svg class="ck-dial" id="ckDial" viewBox="0 0 200 200" aria-hidden="true"></svg>
+        <div class="ck-core">
+          <p class="ck-time"><span id="ckTime">--:--</span><span class="ck-sec" id="ckSec">--</span></p>
+          <p class="ck-tz" id="ckTz">--</p>
+        </div>
+      </div>
+
+      <div class="ck-weather">
+        <div class="wx-head">
+          <span class="wx-icon" id="wxIcon"></span>
+          <div>
+            <p class="wx-temp" id="wxTemp">--<span class="wx-deg">°</span></p>
+            <p class="wx-desc" id="wxDesc">正在获取天气…</p>
+          </div>
+        </div>
+        <dl class="wx-stats">
+          <div class="wx-stat"><dt>体感</dt><dd id="wxFeel">--°</dd></div>
+          <div class="wx-stat"><dt>湿度</dt><dd id="wxHum">--%</dd></div>
+          <div class="wx-stat"><dt>风速</dt><dd id="wxWind">--</dd></div>
+          <div class="wx-stat"><dt>白昼</dt><dd id="wxDay">--</dd></div>
+        </dl>
+        <div class="wx-sun">
+          <span class="wx-sun-item"><i>日出</i><b id="wxSunrise">--:--</b></span>
+          <span class="wx-sun-track"><i id="wxSunFill"></i></span>
+          <span class="wx-sun-item"><i>日落</i><b id="wxSunset">--:--</b></span>
+        </div>
+        <svg class="wx-spark" id="wxSpark" viewBox="0 0 240 44" preserveAspectRatio="none" aria-hidden="true"></svg>
+      </div>
+    </div>
+  </section>
+
   <section class="wrap hub">
     <h1 class="hub-title">服务总览</h1>
     <div id="grid" aria-live="polite"></div>
@@ -91,7 +119,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<script src="assets/js/app.js"></script>
 <script src="assets/js/hud.js"></script>
+<script src="assets/js/app.js"></script>
 </body>
 </html>
