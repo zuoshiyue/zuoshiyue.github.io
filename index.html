@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>服务总台 · zuoshiyue 的 GitHub Pages 导航</title>
-<meta name="description" content="zuoshiyue 的个人服务导航台：自动收录 GitHub Pages 上的部署项目，每日健康巡检，一键直达。">
+<meta name="description" content="zuoshiyue 的个人服务导航台：GitHub Pages 上部署的服务一览，点击直达。">
 <meta name="theme-color" content="#07090f">
 <meta property="og:title" content="服务总台 · zuoshiyue">
-<meta property="og:description" content="自动收录 · 每日体检 · 一键直达的个人服务导航台。">
+<meta property="og:description" content="GitHub Pages 服务导航台：一眼看完，点开即用。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c8cff'/%3E%3Cstop offset='1' stop-color='%2337d3c0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M12 11h8M12 16h8M12 21h5' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>
-(function(){try{var t=localStorage.getItem('hub.theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+(function(){try{var t=localStorage.getItem('hub.theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </script>
 </head>
 <body>
@@ -35,68 +35,19 @@
       </span>
     </a>
 
-    <div class="search" role="search">
-      <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="搜索服务名 / 路径 / 描述  按 / 聚焦">
-      <kbd class="search-kbd">/</kbd>
-    </div>
-
     <div class="topbar-actions">
-      <span class="clock" id="liveClock" title="本地时间">--:--</span>
+      <a class="ghost-btn" href="https://github.com/zuoshiyue" target="_blank" rel="noopener">GitHub</a>
       <button id="themeBtn" class="icon-btn" type="button" title="切换主题（T）" aria-label="切换主题">
         <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
-      <a class="ghost-btn" href="https://github.com/zuoshiyue" target="_blank" rel="noopener">GitHub 主页</a>
     </div>
   </div>
 </header>
 
 <main>
-  <section class="hero wrap">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>自动发现 · 每小时健康巡检</p>
-      <h1>我的服务<br><span class="grad">总台</span></h1>
-      <p class="hero-sub">部署在 GitHub Pages 上的服务会自动收录进来，新项目不用手动登记；每小时巡检一次，挂了的服务直接标红。</p>
-      <div class="hero-meta">
-        <span class="meta-chip" id="updatedChip">数据加载中…</span>
-        <a class="meta-chip meta-chip--link" href="https://github.com/zuoshiyue/zuoshiyue.github.io/actions/workflows/pages.yml" target="_blank" rel="noopener">立即更新 ↗</a>
-        <span class="meta-chip" id="pathChip">根域名 · zuoshiyue.github.io</span>
-      </div>
-    </div>
-    <div class="stat-grid" id="statGrid">
-      <div class="stat-tile"><span class="stat-num" data-count="0">0</span><span class="stat-label">收录服务</span></div>
-      <div class="stat-tile"><span class="stat-num" data-count="0">0</span><span class="stat-label">当前在线</span></div>
-      <div class="stat-tile"><span class="stat-num" data-count="0">0</span><span class="stat-label">异常服务</span></div>
-      <div class="stat-tile"><span class="stat-num" data-count="0">0</span><span class="stat-label">最近更新</span></div>
-    </div>
-  </section>
-
-  <section class="wrap content">
-    <div class="toolbar">
-      <div class="seg" id="statusSeg" role="group" aria-label="状态筛选">
-        <button class="seg-btn is-active" data-status="all">全部</button>
-        <button class="seg-btn" data-status="ok">在线</button>
-        <button class="seg-btn" data-status="bad">异常</button>
-      </div>
-      <div class="tool-right">
-        <label class="select">
-          <span>标签</span>
-          <select id="tagSelect"><option value="all">全部</option></select>
-        </label>
-        <label class="select">
-          <span>排序</span>
-          <select id="sortSelect">
-            <option value="recent">最近更新</option>
-            <option value="status">状态优先</option>
-            <option value="name">按名称</option>
-          </select>
-        </label>
-        <span class="result-count" id="resultCount"></span>
-      </div>
-    </div>
-
-    <h2 class="sec-title" id="allTitle"><span class="sec-bar"></span>全部服务</h2>
+  <section class="wrap hub">
+    <h1 class="hub-title">服务</h1>
     <div class="grid" id="grid" aria-live="polite"></div>
 
     <div class="state-box" id="stateBox" hidden>
@@ -105,24 +56,14 @@
       <p class="state-desc" id="stateDesc"></p>
       <button class="solid-btn" id="stateRetry" type="button">重试</button>
     </div>
-
-    <p class="footnote" id="footnote"></p>
   </section>
 </main>
 
 <footer class="site-foot wrap">
-  <div class="foot-grid">
-    <div>
-      <p class="foot-title">服务总台 · zuoshiyue</p>
-      <p class="foot-desc">清单由 CI 每日扫描 GitHub 仓库与 Pages 部署状态自动生成，并发请求各服务首页做一次存活检测。健康状态仅代表抓取时刻的 HTTP 响应，不代表服务内功能正常。</p>
-    </div>
-    <ul class="foot-links">
-      <li><a href="https://github.com/zuoshiyue?tab=repositories" target="_blank" rel="noopener">全部仓库 ↗</a></li>
-      <li><a href="https://github.com/zuoshiyue/zuoshiyue.github.io" target="_blank" rel="noopener">本导航站源码 ↗</a></li>
-      <li><a href="https://github.com/zuoshiyue/trending-radar" target="_blank" rel="noopener">热榜雷达源码 ↗</a></li>
-    </ul>
-  </div>
-  <p class="foot-note">键盘快捷键：<kbd>/</kbd> 搜索 · <kbd>T</kbd> 主题 · <kbd>Esc</kbd> 关闭提示</p>
+  <p class="foot-line">
+    <span id="footMeta">zuoshiyue · GitHub Pages 导航</span>
+    <a href="https://github.com/zuoshiyue/zuoshiyue.github.io" target="_blank" rel="noopener">源码 ↗</a>
+  </p>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
