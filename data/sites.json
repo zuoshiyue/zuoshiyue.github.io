@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:23:42.557Z",
-  "checkedAt": "2026-12-15T07:23:42.557Z",
+  "generatedAt": "2026-12-15T07:33:01.803Z",
+  "checkedAt": "2026-12-15T07:33:01.803Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 4,
@@ -23,8 +23,8 @@
       "pushedAt": "2026-12-15T05:17:58Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 118,
-      "checkedAt": "2026-12-15T07:23:42.557Z"
+      "latencyMs": 86,
+      "checkedAt": "2026-12-15T07:33:01.803Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -44,8 +44,8 @@
       "pushedAt": "2026-12-15T04:25:45Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 125,
-      "checkedAt": "2026-12-15T07:23:42.557Z"
+      "latencyMs": 92,
+      "checkedAt": "2026-12-15T07:33:01.803Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -65,8 +65,8 @@
       "pushedAt": "2026-12-15T04:25:34Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 209,
-      "checkedAt": "2026-12-15T07:23:42.557Z"
+      "latencyMs": 89,
+      "checkedAt": "2026-12-15T07:33:01.803Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -86,8 +86,8 @@
       "pushedAt": "2026-12-15T04:00:32Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 99,
-      "checkedAt": "2026-12-15T07:23:42.557Z"
+      "latencyMs": 89,
+      "checkedAt": "2026-12-15T07:33:01.803Z"
     }
   ]
 }
