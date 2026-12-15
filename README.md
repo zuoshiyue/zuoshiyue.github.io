@@ -41,6 +41,7 @@ zuoshiyue 的个人星图，托管在 GitHub Pages 根域名：<https://zuoshiyu
 | `category` | 按 `owner/repo` 指定所属分类的 `id` |
 | `hidden` | 需要从导航里剔除的 `owner/repo` |
 | `extra` | 手工登记的外部服务 |
+| `weather.city` | 仪表舱的固定城市，填「上海」就固定显示上海；留空则按访客 IP 自动定位 |
 
 `extra` 里每一项支持：
 
@@ -80,6 +81,7 @@ GITHUB_TOKEN=ghp_xxx npm run discover
 - 根路径由本仓库（`zuoshiyue.github.io`）独占；各子项目仍由各自仓库发布在 `/<repo-name>/` 路径下，互不影响。
 - 绿点红点只反映巡检时刻的 HTTP 响应，不代表服务内部功能正常；灰点表示该站跳过了探活。
 - GitHub Actions 的定时任务常有排队延迟，实际执行时间可能比设定时间晚若干小时。
+- 城市的优先级：访客手动选过的城市 > `weather.city` 配置 > 访客 IP 自动定位。
 - 仪表舱的天气与城市数据来自 [Open-Meteo](https://open-meteo.com/)（免密钥、无需注册），IP 粗定位用 ipwho.is / geojs，地名反查用 BigDataCloud —— 全部由浏览器直连，不回传本站服务器。选定的城市存在浏览器 localStorage 里。
 
 ## License
