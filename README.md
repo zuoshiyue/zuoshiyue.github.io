@@ -5,8 +5,9 @@ zuoshiyue 的个人星图，托管在 GitHub Pages 根域名：<https://zuoshiyu
 ## 它做什么
 
 - **自动发现**：常驻调度每 15 分钟扫描一次 `zuoshiyue` 名下的公开仓库，找出哪些开了 Pages（或填了外部主页），自动推导出访问地址并生成卡片。你新部署一个仓库，它自己就出现在导航里，不用手动登记。
-- **定时巡检**：每次刷新时并发请求每个服务首页，记下 HTTP 状态码与耗时，卡片右上角显示绿点（在线）/ 红点（异常）；常驻调度每 15 分钟巡检一轮。
-- **手写补充**：`config/sites.config.json` 里可以改显示名、写备注、加标签，或挂上不在 GitHub Pages 上的外部服务。
+- **定时巡检**：每次刷新时并发请求每个服务首页，记下 HTTP 状态码与耗时，卡片右下角显示绿点（在线）/ 红点（异常）/ 灰点（未检测）。
+- **分类导航**：首页按分类分组展示——「我的服务」是自建的 Pages，「娱乐」「游戏 · 明日方舟」「游戏 · 魔兽世界」是外部站点。
+- **手写补充**：`config/sites.config.json` 里可以改显示名、写备注、加标签、调整分类，或挂上不在 GitHub Pages 上的外部服务。
 
 ## 目录结构
 
@@ -15,9 +16,9 @@ zuoshiyue 的个人星图，托管在 GitHub Pages 根域名：<https://zuoshiyu
 ├── index.html                  # 单页站点
 ├── assets/
 │   ├── css/style.css           # 深/浅双主题样式
-│   └── js/app.js               # 清单渲染、筛选、搜索、状态展示
-├── config/sites.config.json    # 手写补充配置（显示名/备注/标签/外部服务）
-├── data/sites.json             # 自动生成的清单（含健康状态）
+│   └── js/app.js               # 清单渲染、分类分组、主题切换
+├── config/sites.config.json    # 手写补充配置（显示名/备注/标签/分类/外部服务）
+├── data/sites.json             # 自动生成的清单（含分类与健康状态）
 ├── scripts/
 │   ├── discover.mjs            # 扫描 + 巡检 + 合并配置 → data/sites.json
 │   └── build.mjs               # 汇总 _site/
@@ -25,6 +26,37 @@ zuoshiyue 的个人星图，托管在 GitHub Pages 根域名：<https://zuoshiyu
     ├── pages.yml             # 定时/推送触发的刷新与发布
     └── keepalive.yml         # 常驻调度，每 15 分钟触发一次 pages.yml
 ```
+
+## 配置说明（config/sites.config.json）
+
+| 字段 | 作用 |
+| --- | --- |
+| `categories` | 分类定义：`id` / `name`（分组标题）/ `desc`（副标题）。数组顺序就是首页分组顺序。 |
+| `displayName` | 按 `owner/repo` 覆盖显示名 |
+| `notes` | 按 `owner/repo` 写卡片备注 |
+| `tags` | 按 `owner/repo` 加卡片标签 |
+| `category` | 按 `owner/repo` 指定所属分类的 `id` |
+| `hidden` | 需要从导航里剔除的 `owner/repo` |
+| `extra` | 手工登记的外部服务 |
+
+`extra` 里每一项支持：
+
+```json
+{
+  "name": "bilibili",
+  "url": "https://www.bilibili.com/",
+  "displayName": "哔哩哔哩",
+  "description": "弹幕视频社区，番剧新番、ACG 内容与 UP 主创意。",
+  "category": "fun",
+  "order": 1,
+  "tags": ["视频", "二次元", "社区"],
+  "skipCheck": false
+}
+```
+
+- `category` 对应 `categories` 里的 `id`；没写就落到最后的「other」分组。
+- `order` 控制同一分类内的先后，默认 0。
+- `skipCheck: true` 表示该站会拦自动探活（论坛、英文攻略站、微博等），跳过检测后显示为中性灰点，不会误报「异常」。
 
 ## 本地开发
 
@@ -43,7 +75,7 @@ GITHUB_TOKEN=ghp_xxx npm run discover
 ## 注意
 
 - 根路径由本仓库（`zuoshiyue.github.io`）独占；各子项目仍由各自仓库发布在 `/<repo-name>/` 路径下，互不影响。
-- 绿点红点只反映巡检时刻的 HTTP 响应，不代表服务内部功能正常。
+- 绿点红点只反映巡检时刻的 HTTP 响应，不代表服务内部功能正常；灰点表示该站跳过了探活。
 - GitHub Actions 的定时任务常有排队延迟，实际执行时间可能比设定时间晚若干小时。
 
 ## License

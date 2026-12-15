@@ -1,4 +1,4 @@
-/* 星图 · Atlas · 前端逻辑（极简卡片导航） */
+/* 星图 · Atlas · 前端逻辑（分类卡片导航） */
 (function () {
   "use strict";
 
@@ -16,6 +16,7 @@
 
   var el = {};
   var sites = [];
+  var categories = [];
 
   function $(id) { return document.getElementById(id); }
 
@@ -32,13 +33,17 @@
     return /[\u4e00-\u9fa5\u3040-\u30ff]/.test(s);
   }
 
+  /* 中文名取前两个字，英文名取首字母组合 */
   function monogram(name) {
     var clean = String(name || "?").replace(/[-_\s]+/g, " ").trim();
     if (!clean) return "?";
-    if (isCJK(clean)) return clean.slice(0, 2);
-    var parts = clean.split(" ");
-    if (parts.length > 1) return (parts[0].charAt(0) + parts[1].charAt(0)).toUpperCase();
-    return clean.slice(0, 2).toUpperCase();
+    var words = clean.split(" ").filter(Boolean);
+    var head = words[0] || clean;
+    if (isCJK(head)) return head.slice(0, 2);
+    if (words.length > 1 && /[A-Za-z0-9]/.test(words[1].charAt(0))) {
+      return (head.charAt(0) + words[1].charAt(0)).toUpperCase();
+    }
+    return head.slice(0, 2).toUpperCase();
   }
 
   function pathOf(url) {
@@ -58,17 +63,34 @@
     return p(d.getMonth() + 1) + "-" + p(d.getDate()) + " " + p(d.getHours()) + ":" + p(d.getMinutes());
   }
 
+  function statusOf(site) {
+    if (site.status === "ok") return { cls: "ok", text: "在线" };
+    if (site.status === "bad" || site.status === "down") return { cls: "bad", text: "异常" };
+    if (site.status === "skipped") return { cls: "unknown", text: "未检测" };
+    return { cls: "unknown", text: "未知" };
+  }
+
   function tile(site, index) {
     var name = site.displayName || site.name || "未命名";
     var g = GRADIENTS[index % GRADIENTS.length];
-    var status = site.status === "ok" ? "ok" : (site.status === "down" || site.status === "bad" ? "bad" : "unknown");
-    var statusText = status === "ok" ? "在线" : (status === "bad" ? "异常" : "未知");
+    var st = statusOf(site);
+    var desc = site.note || site.description || "";
+    var tags = (site.tags || []).slice(0, 4);
+    var tagHtml = tags.length
+      ? '<span class="tile-tags">' + tags.map(function (t) {
+          return '<span class="chip">' + esc(t) + "</span>";
+        }).join("") + "</span>"
+      : "";
     return (
       '<a class="tile" href="' + esc(site.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(name) + ' · 新标签打开">' +
         '<span class="tile-icon" style="background:linear-gradient(135deg,' + g[0] + "," + g[1] + ')">' + esc(monogram(name)) + "</span>" +
-        '<span class="tile-name">' + esc(name) + "</span>" +
+        '<span class="tile-body">' +
+          '<span class="tile-name">' + esc(name) + "</span>" +
+          (desc ? '<span class="tile-desc">' + esc(desc) + "</span>" : "") +
+          tagHtml +
+        "</span>" +
         '<span class="tile-foot">' +
-          '<span class="dot ' + status + '" title="' + statusText + '"></span>' +
+          '<span class="dot ' + st.cls + '" title="' + st.text + '"></span>' +
           '<span class="tile-path">' + esc(pathOf(site.url)) + "</span>" +
           '<span class="tile-arrow" aria-hidden="true">↗</span>' +
         "</span>" +
@@ -76,9 +98,48 @@
     );
   }
 
+  /* 按配置里的分类顺序分组；配置里没有的分类排到最后 */
+  function groupByCategory(list) {
+    var order = [];
+    var map = {};
+    categories.forEach(function (c) {
+      var id = c.id;
+      if (!id || map[id]) return;
+      map[id] = { id: id, name: c.name || id, desc: c.desc || "", items: [] };
+      order.push(id);
+    });
+    list.forEach(function (site) {
+      var id = site.category || "other";
+      if (!map[id]) {
+        map[id] = { id: id, name: id, desc: "", items: [] };
+        order.push(id);
+      }
+      map[id].items.push(site);
+    });
+    return order
+      .map(function (id) { return map[id]; })
+      .filter(function (g) { return g.items.length > 0; });
+  }
+
   function render(list) {
     if (!el.grid) return;
-    el.grid.innerHTML = list.map(tile).join("");
+    var groups = groupByCategory(list);
+    var counter = 0;
+    el.grid.innerHTML = groups.map(function (g) {
+      var tiles = g.items.map(function (site) {
+        return tile(site, counter++);
+      }).join("");
+      return (
+        '<section class="section">' +
+          '<div class="section-head">' +
+            '<h2 class="section-title">' + esc(g.name) + "</h2>" +
+            (g.desc ? '<span class="section-desc">' + esc(g.desc) + "</span>" : "") +
+            '<span class="section-count">' + g.items.length + " 个</span>" +
+          "</div>" +
+          '<div class="grid">' + tiles + "</div>" +
+        "</section>"
+      );
+    }).join("");
   }
 
   function showState(ico, title, desc, canRetry) {
@@ -104,7 +165,7 @@
   function load() {
     if (el.grid) {
       el.grid.innerHTML =
-        '<div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+        '<div class="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>';
     }
     fetch(DATA_URL, { cache: "no-cache" })
       .then(function (r) {
@@ -113,6 +174,7 @@
       })
       .then(function (json) {
         sites = json.sites || [];
+        categories = json.categories || [];
         hideState();
         render(sites);
         paintFoot(json);

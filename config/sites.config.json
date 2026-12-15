@@ -1,27 +1,50 @@
 {
-  "_说明": "手写补充配置。自动发现之外，这里可以改显示名、写备注、加标签，或挂上不在 GitHub Pages 上的外部服务。改完 push，CI 会重新生成 data/sites.json。",
+  "_说明": "手写补充配置。自动发现之外，这里可以改显示名、写备注、加标签、归类，或挂上不在 GitHub Pages 上的外部服务。改完 push，CI 会重新生成 data/sites.json。",
+  "_分类说明": "categories 决定首页分组的顺序与标题；category 把站点归到某个分组（id），tags 是分组内的自由标签。extra 里的 skipCheck=true 表示该站会拦截自动探活，跳过检测后显示为中性状态。",
+  "categories": [
+    {
+      "id": "self",
+      "name": "我的服务",
+      "desc": "GitHub Pages 上自建、每日自动巡检的服务"
+    },
+    {
+      "id": "fun",
+      "name": "娱乐",
+      "desc": "日常刷一刷的站点"
+    },
+    {
+      "id": "ark",
+      "name": "游戏 · 明日方舟",
+      "desc": "关卡速查、性价比计算与作业站"
+    },
+    {
+      "id": "wow",
+      "name": "游戏 · 魔兽世界",
+      "desc": "攻略、数据库与解谜工具"
+    }
+  ],
   "displayName": {
     "zuoshiyue/trending-radar": "热榜雷达",
-    "zuoshiyue/oil-price-viewer": "原油价格看板",
-    "zuoshiyue/gold-price-viewer": "黄金价格看板",
+    "zuoshiyue/gold-price-viewer": "金价看板",
+    "zuoshiyue/oil-price-viewer": "油价看板",
     "zuoshiyue/aqua-cup": "晨杯"
   },
   "notes": {
-    "zuoshiyue/trending-radar": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
-    "zuoshiyue/oil-price-viewer": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
-    "zuoshiyue/gold-price-viewer": "黄金价格实时行情与走势，部署在 GitHub Pages。",
-    "zuoshiyue/aqua-cup": "每日饮水提醒与记录。"
+    "zuoshiyue/trending-radar": "GitHub Trending 官方榜每 2 小时抓取，转成中文速报：趋势榜、新星速览、话题归类与 README 速读。",
+    "zuoshiyue/gold-price-viewer": "国际金价（伦敦金现、COMEX 黄金）、上金所 Au99.99 与 34 家金店足金／饰品金价，含较交易所基准的溢价对比。",
+    "zuoshiyue/oil-price-viewer": "发改委 92／95／98／0 号挂牌价，含 31 省对比、阶梯走势与 Brent 原油叠加对照。",
+    "zuoshiyue/aqua-cup": "每日饮水提醒与记录，按含水量折算净水，每天凌晨自动开启新的一天。"
   },
   "tags": {
     "zuoshiyue/trending-radar": [
       "资讯",
       "每日更新"
     ],
-    "zuoshiyue/oil-price-viewer": [
+    "zuoshiyue/gold-price-viewer": [
       "行情",
       "工具"
     ],
-    "zuoshiyue/gold-price-viewer": [
+    "zuoshiyue/oil-price-viewer": [
       "行情",
       "工具"
     ],
@@ -30,6 +53,146 @@
       "每日更新"
     ]
   },
+  "category": {
+    "zuoshiyue/trending-radar": "self",
+    "zuoshiyue/gold-price-viewer": "self",
+    "zuoshiyue/oil-price-viewer": "self",
+    "zuoshiyue/aqua-cup": "self"
+  },
   "hidden": [],
-  "extra": []
+  "extra": [
+    {
+      "name": "bilibili",
+      "url": "https://www.bilibili.com/",
+      "displayName": "哔哩哔哩",
+      "description": "弹幕视频社区，番剧新番、ACG 内容与 UP 主创意。",
+      "category": "fun",
+      "order": 1,
+      "tags": [
+        "视频",
+        "二次元",
+        "社区"
+      ]
+    },
+    {
+      "name": "weibo-hot",
+      "url": "https://weibo.com/hot/search",
+      "displayName": "微博热搜榜",
+      "description": "微博实时热搜榜，全网热点一分钟速览。",
+      "category": "fun",
+      "order": 2,
+      "tags": [
+        "热搜",
+        "资讯"
+      ],
+      "skipCheck": true
+    },
+    {
+      "name": "xiaohongshu",
+      "url": "https://www.xiaohongshu.com/explore?language=zh-CN",
+      "displayName": "小红书发现页",
+      "description": "小红书发现流，笔记种草与生活灵感。",
+      "category": "fun",
+      "order": 3,
+      "tags": [
+        "社区",
+        "种草",
+        "生活"
+      ]
+    },
+    {
+      "name": "dongchedi",
+      "url": "https://www.dongchedi.com/",
+      "displayName": "懂车帝",
+      "description": "汽车资讯与选车报价，含车型对比、销量榜与购车计算。",
+      "category": "fun",
+      "order": 4,
+      "tags": [
+        "汽车",
+        "资讯",
+        "行情"
+      ]
+    },
+    {
+      "name": "ark-yituliu",
+      "url": "https://ark.yituliu.cn/survey/operators",
+      "displayName": "明日方舟一图流",
+      "description": "关卡推荐、商店与礼包性价比、物品价值表、攒抽与公招计算器。",
+      "category": "ark",
+      "order": 1,
+      "tags": [
+        "明日方舟",
+        "工具",
+        "速查"
+      ]
+    },
+    {
+      "name": "prts-plus",
+      "url": "https://prts.plus/",
+      "displayName": "PRTS 作业站",
+      "description": "PRTS Plus 作业站，生成可直接导入游戏的 JSON 作业。",
+      "category": "ark",
+      "order": 2,
+      "tags": [
+        "明日方舟",
+        "工具",
+        "作业"
+      ]
+    },
+    {
+      "name": "icy-veins",
+      "url": "https://www.icy-veins.com/wow/",
+      "displayName": "Icy Veins 魔兽攻略",
+      "description": "国际魔兽攻略站：职业天赋、专精、装备、团队副本与升级路线。",
+      "category": "wow",
+      "order": 1,
+      "tags": [
+        "魔兽世界",
+        "攻略",
+        "英文站"
+      ],
+      "skipCheck": true
+    },
+    {
+      "name": "wowhead",
+      "url": "https://www.wowhead.com/cn",
+      "displayName": "Wowhead 魔兽Wiki",
+      "description": "魔兽世界中文数据库：装备、天赋、任务、配方与副本掉落全量查询。",
+      "category": "wow",
+      "order": 2,
+      "tags": [
+        "魔兽世界",
+        "数据库",
+        "Wiki"
+      ],
+      "skipCheck": true
+    },
+    {
+      "name": "wowbeacon",
+      "url": "http://wowbeacon.cn/#work/haven/crate",
+      "displayName": "奇闻之境解谜台",
+      "description": "魔兽「奇闻之境」中文解谜工作台，录入游戏盘面即可算出摆法、点击位置与路线。",
+      "category": "wow",
+      "order": 3,
+      "tags": [
+        "魔兽世界",
+        "解谜",
+        "工具"
+      ]
+    },
+    {
+      "name": "nga-wow",
+      "url": "https://ngabbs.com/thread.php?fid=7&rand=696",
+      "displayName": "NGA 魔兽版",
+      "description": "艾泽拉斯国家地理 · NGA 玩家社区的魔兽世界版面，职业攻略、插件与组队讨论。",
+      "category": "wow",
+      "order": 4,
+      "tags": [
+        "魔兽世界",
+        "论坛",
+        "社区"
+      ],
+      "skipCheck": true
+    }
+  ]
 }
