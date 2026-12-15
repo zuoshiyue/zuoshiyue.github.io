@@ -3,17 +3,32 @@
   "displayName": {
     "zuoshiyue/trending-radar": "热榜雷达",
     "zuoshiyue/oil-price-viewer": "原油价格看板",
-    "zuoshiyue/gold-price-viewer": "黄金价格看板"
+    "zuoshiyue/gold-price-viewer": "黄金价格看板",
+    "zuoshiyue/aqua-cup": "晨杯"
   },
   "notes": {
     "zuoshiyue/trending-radar": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
     "zuoshiyue/oil-price-viewer": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
-    "zuoshiyue/gold-price-viewer": "黄金价格实时行情与走势，部署在 GitHub Pages。"
+    "zuoshiyue/gold-price-viewer": "黄金价格实时行情与走势，部署在 GitHub Pages。",
+    "zuoshiyue/aqua-cup": "每日饮水提醒与记录。"
   },
   "tags": {
-    "zuoshiyue/trending-radar": ["资讯", "每日更新"],
-    "zuoshiyue/oil-price-viewer": ["行情", "工具"],
-    "zuoshiyue/gold-price-viewer": ["行情", "工具"]
+    "zuoshiyue/trending-radar": [
+      "资讯",
+      "每日更新"
+    ],
+    "zuoshiyue/oil-price-viewer": [
+      "行情",
+      "工具"
+    ],
+    "zuoshiyue/gold-price-viewer": [
+      "行情",
+      "工具"
+    ],
+    "zuoshiyue/aqua-cup": [
+      "提醒",
+      "每日更新"
+    ]
   },
   "hidden": [],
   "extra": []
