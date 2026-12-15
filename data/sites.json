@@ -29,14 +29,17 @@
     {
       "key": "zuoshiyue/aqua-cup",
       "name": "aqua-cup",
-      "displayName": "aqua-cup",
+      "displayName": "晨杯",
       "url": "https://zuoshiyue.github.io/aqua-cup/",
       "repoUrl": "https://github.com/zuoshiyue/aqua-cup",
       "description": "晨杯 · 每日饮水提醒与记录",
-      "note": "",
+      "note": "每日饮水提醒与记录。",
       "language": "HTML",
       "topics": [],
-      "tags": [],
+      "tags": [
+        "提醒",
+        "每日更新"
+      ],
       "origin": "pages",
       "pushedAt": "2026-12-15T04:00:32Z",
       "status": "ok",
