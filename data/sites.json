@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T00:18:47.867Z",
-  "checkedAt": "2026-12-15T00:18:47.867Z",
+  "generatedAt": "2026-12-15T00:33:52.996Z",
+  "checkedAt": "2026-12-15T00:33:52.996Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 3,
@@ -20,32 +20,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-15T00:04:07Z",
+      "pushedAt": "2026-12-15T00:19:03Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 132,
-      "checkedAt": "2026-12-15T00:18:47.867Z"
-    },
-    {
-      "key": "zuoshiyue/oil-price-viewer",
-      "name": "oil-price-viewer",
-      "displayName": "原油价格看板",
-      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
-      "description": "",
-      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-15T00:03:54Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 123,
-      "checkedAt": "2026-12-15T00:18:47.867Z"
+      "latencyMs": 135,
+      "checkedAt": "2026-12-15T00:33:52.996Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -62,11 +41,32 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-15T00:03:47Z",
+      "pushedAt": "2026-12-15T00:18:58Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 127,
-      "checkedAt": "2026-12-15T00:18:47.867Z"
+      "latencyMs": 164,
+      "checkedAt": "2026-12-15T00:33:52.996Z"
+    },
+    {
+      "key": "zuoshiyue/oil-price-viewer",
+      "name": "oil-price-viewer",
+      "displayName": "原油价格看板",
+      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
+      "description": "",
+      "note": "国际原油价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-15T00:18:50Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 126,
+      "checkedAt": "2026-12-15T00:33:52.996Z"
     }
   ]
 }
