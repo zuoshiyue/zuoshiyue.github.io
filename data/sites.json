@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T03:48:44.352Z",
-  "checkedAt": "2026-12-15T03:48:44.352Z",
+  "generatedAt": "2026-12-15T04:03:48.028Z",
+  "checkedAt": "2026-12-15T04:03:48.028Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
-  "count": 3,
+  "count": 4,
   "sites": [
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -20,11 +20,29 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-15T03:48:32Z",
+      "pushedAt": "2026-12-15T04:03:33Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 130,
-      "checkedAt": "2026-12-15T03:48:44.352Z"
+      "latencyMs": 36,
+      "checkedAt": "2026-12-15T04:03:48.028Z"
+    },
+    {
+      "key": "zuoshiyue/aqua-cup",
+      "name": "aqua-cup",
+      "displayName": "aqua-cup",
+      "url": "https://zuoshiyue.github.io/aqua-cup/",
+      "repoUrl": "https://github.com/zuoshiyue/aqua-cup",
+      "description": "晨杯 · 每日饮水提醒与记录",
+      "note": "",
+      "language": "HTML",
+      "topics": [],
+      "tags": [],
+      "origin": "pages",
+      "pushedAt": "2026-12-15T04:00:32Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 27,
+      "checkedAt": "2026-12-15T04:03:48.028Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -41,11 +59,11 @@
         "工具"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-15T03:33:53Z",
+      "pushedAt": "2026-12-15T03:48:52Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 136,
-      "checkedAt": "2026-12-15T03:48:44.352Z"
+      "latencyMs": 48,
+      "checkedAt": "2026-12-15T04:03:48.028Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -62,11 +80,11 @@
         "每日更新"
       ],
       "origin": "pages",
-      "pushedAt": "2026-12-15T03:33:45Z",
+      "pushedAt": "2026-12-15T03:48:50Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 318,
-      "checkedAt": "2026-12-15T03:48:44.352Z"
+      "latencyMs": 59,
+      "checkedAt": "2026-12-15T04:03:48.028Z"
     }
   ]
 }
