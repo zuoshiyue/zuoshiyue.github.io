@@ -121,7 +121,7 @@
     {
       "name": "tophub-ent",
       "url": "https://tophub.today/c/ent",
-      "displayName": "今日热榜 · 娱乐",
+      "displayName": "今日热榜",
       "description": "今日热榜的娱乐分类，聚合抖音、B 站、豆瓣、虎扑等平台的热榜，一页看全娱乐热点。",
       "category": "fun",
       "order": 5,
@@ -200,7 +200,7 @@
     {
       "name": "icy-veins",
       "url": "https://www.icy-veins.com/wow/",
-      "displayName": "Icy Veins 魔兽攻略",
+      "displayName": "Icy Veins",
       "description": "国际魔兽攻略站：职业天赋、专精、装备、团队副本与升级路线。",
       "category": "wow",
       "order": 2,
@@ -214,7 +214,7 @@
     {
       "name": "wowhead",
       "url": "https://www.wowhead.com/cn",
-      "displayName": "Wowhead 魔兽Wiki",
+      "displayName": "Wowhead",
       "description": "魔兽世界中文数据库：装备、天赋、任务、配方与副本掉落全量查询。",
       "category": "wow",
       "order": 3,

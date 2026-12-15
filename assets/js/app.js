@@ -17,6 +17,7 @@
   var el = {};
   var sites = [];
   var categories = [];
+  var hubHost = "";
 
   function $(id) { return document.getElementById(id); }
 
@@ -46,10 +47,17 @@
     return head.slice(0, 2).toUpperCase();
   }
 
-  function pathOf(url) {
+  /* 卡片右下角的坐标：自建服务看路径，外部服务看域名 */
+  function coordinateOf(url) {
     try {
       var u = new URL(url);
-      return u.pathname || "/";
+      var host = u.host.replace(/^www\./, "");
+      var p = u.pathname || "/";
+      if (host === hubHost) {
+        var seg = p.replace(/^\/+|\/+$/g, "");
+        return seg || host;
+      }
+      return host;
     } catch (e) {
       return url || "";
     }
@@ -75,7 +83,7 @@
     var g = GRADIENTS[index % GRADIENTS.length];
     var st = statusOf(site);
     var desc = site.note || site.description || "";
-    var tags = (site.tags || []).slice(0, 4);
+    var tags = (site.tags || []).slice(0, 3);
     var tagHtml = tags.length
       ? '<span class="tile-tags">' + tags.map(function (t) {
           return '<span class="chip">' + esc(t) + "</span>";
@@ -83,17 +91,16 @@
       : "";
     return (
       '<a class="tile" href="' + esc(site.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(name) + ' · 新标签打开">' +
-        '<span class="tile-icon" style="background:linear-gradient(135deg,' + g[0] + "," + g[1] + ')">' + esc(monogram(name)) + "</span>" +
-        '<span class="tile-body">' +
+        '<span class="tile-head">' +
+          '<span class="tile-icon" style="background:linear-gradient(135deg,' + g[0] + "," + g[1] + ')">' + esc(monogram(name)) + "</span>" +
           '<span class="tile-name">' + esc(name) + "</span>" +
-          (desc ? '<span class="tile-desc">' + esc(desc) + "</span>" : "") +
-          tagHtml +
         "</span>" +
+        (desc ? '<span class="tile-desc">' + esc(desc) + "</span>" : '<span class="tile-desc"></span>') +
         '<span class="tile-foot">' +
-          '<span class="dot ' + st.cls + '" title="' + st.text + '"></span>' +
-          '<span class="tile-path">' + esc(pathOf(site.url)) + "</span>" +
-          '<span class="tile-arrow" aria-hidden="true">↗</span>' +
+          tagHtml +
+          '<span class="tile-coord">' + esc(coordinateOf(site.url)) + "</span>" +
         "</span>" +
+        '<span class="tile-beacon" title="' + st.text + '"><span class="dot ' + st.cls + '"></span></span>' +
       "</a>"
     );
   }
@@ -175,6 +182,7 @@
       .then(function (json) {
         sites = json.sites || [];
         categories = json.categories || [];
+        try { hubHost = new URL(json.hub || "").host.replace(/^www\./, ""); } catch (e) { hubHost = ""; }
         hideState();
         render(sites);
         paintFoot(json);
