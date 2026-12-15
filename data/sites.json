@@ -1,10 +1,52 @@
 {
-  "generatedAt": "2026-12-15T04:03:48.028Z",
-  "checkedAt": "2026-12-15T04:03:48.028Z",
+  "generatedAt": "2026-12-15T04:15:30.111Z",
+  "checkedAt": "2026-12-15T04:15:30.111Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 4,
   "sites": [
+    {
+      "key": "zuoshiyue/trending-radar",
+      "name": "trending-radar",
+      "displayName": "热榜雷达",
+      "url": "https://zuoshiyue.github.io/trending-radar/",
+      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
+      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
+      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "资讯",
+        "每日更新"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-15T04:15:14Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 83,
+      "checkedAt": "2026-12-15T04:15:30.111Z"
+    },
+    {
+      "key": "zuoshiyue/gold-price-viewer",
+      "name": "gold-price-viewer",
+      "displayName": "黄金价格看板",
+      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
+      "description": "",
+      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
+      "language": "JavaScript",
+      "topics": [],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "origin": "pages",
+      "pushedAt": "2026-12-15T04:03:55Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 78,
+      "checkedAt": "2026-12-15T04:15:30.111Z"
+    },
     {
       "key": "zuoshiyue/oil-price-viewer",
       "name": "oil-price-viewer",
@@ -23,8 +65,8 @@
       "pushedAt": "2026-12-15T04:03:33Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 36,
-      "checkedAt": "2026-12-15T04:03:48.028Z"
+      "latencyMs": 145,
+      "checkedAt": "2026-12-15T04:15:30.111Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -44,50 +86,8 @@
       "pushedAt": "2026-12-15T04:00:32Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 27,
-      "checkedAt": "2026-12-15T04:03:48.028Z"
-    },
-    {
-      "key": "zuoshiyue/gold-price-viewer",
-      "name": "gold-price-viewer",
-      "displayName": "黄金价格看板",
-      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
-      "description": "",
-      "note": "黄金价格实时行情与走势，部署在 GitHub Pages。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-15T03:48:52Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 48,
-      "checkedAt": "2026-12-15T04:03:48.028Z"
-    },
-    {
-      "key": "zuoshiyue/trending-radar",
-      "name": "trending-radar",
-      "displayName": "热榜雷达",
-      "url": "https://zuoshiyue.github.io/trending-radar/",
-      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
-      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报",
-      "note": "把 GitHub Trending 做成中文情报速报，日/周/月榜每日自动刷新，还能读 README。",
-      "language": "JavaScript",
-      "topics": [],
-      "tags": [
-        "资讯",
-        "每日更新"
-      ],
-      "origin": "pages",
-      "pushedAt": "2026-12-15T03:48:50Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 59,
-      "checkedAt": "2026-12-15T04:03:48.028Z"
+      "latencyMs": 83,
+      "checkedAt": "2026-12-15T04:15:30.111Z"
     }
   ]
 }
