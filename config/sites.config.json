@@ -269,6 +269,19 @@
         "社区"
       ],
       "skipCheck": true
+    },
+    {
+      "name": "yorg",
+      "url": "https://yorg.io/",
+      "displayName": "yorg",
+      "description": "YORG.io 网页塔防生存建造游戏：采集资源、搭建基地与防线，抵御一波波怪物夜袭。",
+      "category": "fun",
+      "order": 6,
+      "tags": [
+        "游戏",
+        "塔防",
+        "建造"
+      ]
     }
   ]
 }

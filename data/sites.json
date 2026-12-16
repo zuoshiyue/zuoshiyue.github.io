@@ -3,7 +3,7 @@
   "checkedAt": "2026-12-16T02:18:54.877Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
-  "count": 21,
+  "count": 22,
   "weather": {},
   "categories": [
     {
@@ -323,6 +323,31 @@
       "statusCode": 0,
       "latencyMs": 0,
       "checkedAt": ""
+    },
+    {
+      "key": "extra:yorg",
+      "name": "yorg",
+      "displayName": "yorg",
+      "url": "https://yorg.io/",
+      "repoUrl": "",
+      "description": "YORG.io 网页塔防生存建造游戏：采集资源、搭建基地与防线，抵御一波波怪物夜袭。",
+      "note": "YORG.io 网页塔防生存建造游戏：采集资源、搭建基地与防线，抵御一波波怪物夜袭。",
+      "language": "",
+      "topics": [],
+      "tags": [
+        "游戏",
+        "塔防",
+        "建造"
+      ],
+      "category": "fun",
+      "order": 6,
+      "skipCheck": false,
+      "origin": "manual",
+      "pushedAt": "",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 1200,
+      "checkedAt": "2026-12-16T02:23:02.097Z"
     },
     {
       "key": "extra:nicecloud",
