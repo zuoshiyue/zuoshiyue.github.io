@@ -271,6 +271,20 @@
       "skipCheck": true
     },
     {
+      "name": "decrypt-day",
+      "url": "https://decrypt.day/",
+      "displayName": "脱壳站",
+      "description": "Decrypt IPA Store：在线 iOS 应用脱壳（砸壳）与 IPA 下载，可按 App 名称、App ID 或 App Store 链接搜索。",
+      "category": "fun",
+      "order": 7,
+      "tags": [
+        "iOS",
+        "脱壳",
+        "IPA"
+      ],
+      "skipCheck": true
+    },
+    {
       "name": "yorg",
       "url": "https://yorg.io/",
       "displayName": "yorg",
