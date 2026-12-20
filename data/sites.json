@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:30:40.055Z",
-  "checkedAt": "2026-12-20T21:30:40.055Z",
+  "generatedAt": "2026-12-20T21:45:54.813Z",
+  "checkedAt": "2026-12-20T21:45:54.813Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 23,
@@ -58,11 +58,11 @@
       "order": 0,
       "skipCheck": false,
       "origin": "pages",
-      "pushedAt": "2026-12-20T21:17:35Z",
+      "pushedAt": "2026-12-20T21:32:39Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 186,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 145,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -92,8 +92,8 @@
       "pushedAt": "2026-12-20T20:16:43Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 181,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 354,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -123,8 +123,8 @@
       "pushedAt": "2026-12-20T19:14:46Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 141,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 157,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "zuoshiyue/mini-game-hub",
@@ -153,8 +153,8 @@
       "pushedAt": "2026-12-20T09:28:01Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 129,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 147,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "zuoshiyue/image-gallery",
@@ -184,8 +184,8 @@
       "pushedAt": "2026-12-16T05:40:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 126,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 96,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "zuoshiyue/docs",
@@ -214,8 +214,8 @@
       "pushedAt": "2026-12-16T05:08:48Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 335,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 96,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -245,8 +245,8 @@
       "pushedAt": "2026-12-16T05:08:39Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 111,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 95,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "extra:bilibili",
@@ -270,8 +270,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 826,
-      "checkedAt": "2026-12-20T21:30:40.055Z",
+      "latencyMs": 1379,
+      "checkedAt": "2026-12-20T21:45:54.813Z",
       "finalUrl": "https://www.bilibili.com/zh-Hans"
     },
     {
@@ -320,9 +320,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1207,
-      "checkedAt": "2026-12-20T21:30:40.055Z",
-      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__6af27e06-2c0f-4704-afef-5772152afb2f&verifyMsg="
+      "latencyMs": 2710,
+      "checkedAt": "2026-12-20T21:45:54.813Z",
+      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__c8b6d624-8fdb-4432-9b40-8eac7bf2d0cc&verifyMsg="
     },
     {
       "key": "extra:dongchedi",
@@ -346,8 +346,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1031,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 1316,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "extra:tophub-ent",
@@ -394,10 +394,10 @@
       "skipCheck": false,
       "origin": "manual",
       "pushedAt": "",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 828,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "status": "bad",
+      "statusCode": 0,
+      "latencyMs": 15000,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "extra:decrypt-day",
@@ -446,8 +446,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 802,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 1039,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "extra:csyx",
@@ -471,8 +471,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 173,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 175,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "extra:ark-yituliu",
@@ -496,8 +496,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 483,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 1332,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "extra:prts-plus",
@@ -521,8 +521,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 871,
-      "checkedAt": "2026-12-20T21:30:40.055Z"
+      "latencyMs": 1726,
+      "checkedAt": "2026-12-20T21:45:54.813Z"
     },
     {
       "key": "extra:wow-armory",
@@ -546,8 +546,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1357,
-      "checkedAt": "2026-12-20T21:30:40.055Z",
+      "latencyMs": 1757,
+      "checkedAt": "2026-12-20T21:45:54.813Z",
       "finalUrl": "https://wow.blizzard.cn/worldsoul/armory/"
     },
     {
@@ -622,8 +622,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 826,
-      "checkedAt": "2026-12-20T21:30:40.055Z",
+      "latencyMs": 757,
+      "checkedAt": "2026-12-20T21:45:54.813Z",
       "finalUrl": "http://wowbeacon.cn/"
     },
     {
