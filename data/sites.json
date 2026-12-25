@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T10:31:03.024Z",
-  "checkedAt": "2026-12-25T10:31:03.024Z",
+  "generatedAt": "2026-12-25T10:46:21.516Z",
+  "checkedAt": "2026-12-25T10:46:21.516Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 23,
@@ -34,6 +34,36 @@
   ],
   "sites": [
     {
+      "key": "zuoshiyue/mini-game-hub",
+      "name": "mini-game-hub",
+      "displayName": "mini-game-hub",
+      "url": "https://zuoshiyue.github.io/mini-game-hub/",
+      "repoUrl": "https://github.com/zuoshiyue/mini-game-hub",
+      "description": "游戏中心 · 18 款精选益智游戏（数独/扫雷/推箱子/2048 等），关卡算法实时生成，H5 可玩",
+      "note": "",
+      "language": "JavaScript",
+      "topics": [
+        "chinese",
+        "game-hub",
+        "games",
+        "github-pages",
+        "h5",
+        "javascript",
+        "puzzle",
+        "static-site"
+      ],
+      "tags": [],
+      "category": "self",
+      "order": 0,
+      "skipCheck": false,
+      "origin": "pages",
+      "pushedAt": "2026-12-25T10:41:08Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 142,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
+    },
+    {
       "key": "zuoshiyue/trending-radar",
       "name": "trending-radar",
       "displayName": "热榜雷达",
@@ -58,11 +88,11 @@
       "order": 0,
       "skipCheck": false,
       "origin": "pages",
-      "pushedAt": "2026-12-25T10:20:46Z",
+      "pushedAt": "2026-12-25T10:35:28Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 179,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 107,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -92,8 +122,8 @@
       "pushedAt": "2026-12-25T10:14:57Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 186,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 137,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -123,38 +153,8 @@
       "pushedAt": "2026-12-25T09:20:52Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 182,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
-    },
-    {
-      "key": "zuoshiyue/mini-game-hub",
-      "name": "mini-game-hub",
-      "displayName": "mini-game-hub",
-      "url": "https://zuoshiyue.github.io/mini-game-hub/",
-      "repoUrl": "https://github.com/zuoshiyue/mini-game-hub",
-      "description": "游戏中心 · 18 款精选益智游戏（数独/扫雷/推箱子/2048 等），关卡算法实时生成，H5 可玩",
-      "note": "",
-      "language": "JavaScript",
-      "topics": [
-        "chinese",
-        "game-hub",
-        "games",
-        "github-pages",
-        "h5",
-        "javascript",
-        "puzzle",
-        "static-site"
-      ],
-      "tags": [],
-      "category": "self",
-      "order": 0,
-      "skipCheck": false,
-      "origin": "pages",
-      "pushedAt": "2026-12-24T10:29:05Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 155,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 154,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "zuoshiyue/image-gallery",
@@ -184,8 +184,8 @@
       "pushedAt": "2026-12-16T05:40:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 94,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 80,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "zuoshiyue/docs",
@@ -214,8 +214,8 @@
       "pushedAt": "2026-12-16T05:08:48Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 108,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 76,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -245,8 +245,8 @@
       "pushedAt": "2026-12-16T05:08:39Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 112,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 61,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "extra:bilibili",
@@ -270,8 +270,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1639,
-      "checkedAt": "2026-12-25T10:31:03.024Z",
+      "latencyMs": 1314,
+      "checkedAt": "2026-12-25T10:46:21.516Z",
       "finalUrl": "https://www.bilibili.com/zh-Hans"
     },
     {
@@ -320,9 +320,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1415,
-      "checkedAt": "2026-12-25T10:31:03.024Z",
-      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__371aeb39-1769-4652-851a-53d79974ef33&verifyMsg="
+      "latencyMs": 1670,
+      "checkedAt": "2026-12-25T10:46:21.516Z",
+      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__4a8dbd7d-8d44-44ad-8a5c-d92f2e196073&verifyMsg="
     },
     {
       "key": "extra:dongchedi",
@@ -346,8 +346,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1027,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 1367,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "extra:tophub-ent",
@@ -396,8 +396,8 @@
       "pushedAt": "",
       "status": "bad",
       "statusCode": 0,
-      "latencyMs": 15003,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 15001,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "extra:decrypt-day",
@@ -446,8 +446,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 790,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 847,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "extra:csyx",
@@ -471,8 +471,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 185,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 125,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "extra:ark-yituliu",
@@ -496,8 +496,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1329,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 846,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "extra:prts-plus",
@@ -521,8 +521,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1521,
-      "checkedAt": "2026-12-25T10:31:03.024Z"
+      "latencyMs": 905,
+      "checkedAt": "2026-12-25T10:46:21.516Z"
     },
     {
       "key": "extra:wow-armory",
@@ -546,8 +546,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 3061,
-      "checkedAt": "2026-12-25T10:31:03.024Z",
+      "latencyMs": 879,
+      "checkedAt": "2026-12-25T10:46:21.516Z",
       "finalUrl": "https://wow.blizzard.cn/worldsoul/armory/"
     },
     {
@@ -622,8 +622,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1706,
-      "checkedAt": "2026-12-25T10:31:03.024Z",
+      "latencyMs": 1878,
+      "checkedAt": "2026-12-25T10:46:21.516Z",
       "finalUrl": "http://wowbeacon.cn/"
     },
     {
