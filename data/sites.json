@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T15:30:51.833Z",
-  "checkedAt": "2026-12-27T15:30:51.833Z",
+  "generatedAt": "2026-12-27T15:32:07.688Z",
+  "checkedAt": "2026-12-27T15:32:07.688Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 25,
@@ -36,14 +36,18 @@
     {
       "key": "zuoshiyue/cut-deck",
       "name": "cut-deck",
-      "displayName": "cut-deck",
+      "displayName": "减脂舱",
       "url": "https://zuoshiyue.github.io/cut-deck/",
       "repoUrl": "https://github.com/zuoshiyue/cut-deck",
       "description": "大体重减脂训练计划管理闪应用 · 周日历 + 跟练计时 + 组记录 + 身体数据",
-      "note": "",
+      "note": "大体重减脂训练计划管理：适应期／进阶期两套周计划、跟练倒计时、组记录与身体数据趋势，纯本地存储。",
       "language": "JavaScript",
       "topics": [],
-      "tags": [],
+      "tags": [
+        "健身",
+        "减脂",
+        "工具"
+      ],
       "category": "self",
       "order": 0,
       "skipCheck": false,
@@ -51,8 +55,8 @@
       "pushedAt": "2026-12-27T15:30:34Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 245,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 32,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "zuoshiyue/trending-radar",
@@ -82,8 +86,8 @@
       "pushedAt": "2026-12-27T15:19:06Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 57,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 35,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -113,8 +117,8 @@
       "pushedAt": "2026-12-27T15:04:28Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 110,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 85,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -144,8 +148,8 @@
       "pushedAt": "2026-12-27T14:30:40Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 120,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 90,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "zuoshiyue/mini-game-hub",
@@ -174,20 +178,24 @@
       "pushedAt": "2026-12-27T10:23:49Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 37,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 82,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "zuoshiyue/cyber-divination",
       "name": "cyber-divination",
-      "displayName": "cyber-divination",
+      "displayName": "赛博铜钱",
       "url": "https://zuoshiyue.github.io/cyber-divination/",
       "repoUrl": "https://github.com/zuoshiyue/cyber-divination",
       "description": "赛博起卦 · 用代码演绎六十四卦的赛博占卜小工具",
-      "note": "",
+      "note": "赛博铜钱起卦：三枚铜钱摇卦得本卦与变卦，附卦辞爻辞解读与卦象直查，纯静态、无需登录。",
       "language": "JavaScript",
       "topics": [],
-      "tags": [],
+      "tags": [
+        "占卜",
+        "娱乐",
+        "周易"
+      ],
       "category": "self",
       "order": 0,
       "skipCheck": false,
@@ -195,8 +203,8 @@
       "pushedAt": "2026-12-26T01:36:06Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 36,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 74,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "zuoshiyue/image-gallery",
@@ -226,8 +234,8 @@
       "pushedAt": "2026-12-16T05:40:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 23,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 35,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "zuoshiyue/docs",
@@ -256,8 +264,8 @@
       "pushedAt": "2026-12-16T05:08:48Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 108,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 32,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -287,8 +295,8 @@
       "pushedAt": "2026-12-16T05:08:39Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 37,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 29,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "extra:bilibili",
@@ -312,8 +320,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1204,
-      "checkedAt": "2026-12-27T15:30:51.833Z",
+      "latencyMs": 1041,
+      "checkedAt": "2026-12-27T15:32:07.688Z",
       "finalUrl": "https://www.bilibili.com/zh-Hans"
     },
     {
@@ -362,9 +370,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1736,
-      "checkedAt": "2026-12-27T15:30:51.833Z",
-      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__dfda4969-00b2-4952-9364-39285314b1e9&verifyMsg="
+      "latencyMs": 1047,
+      "checkedAt": "2026-12-27T15:32:07.688Z",
+      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__d2523e4b-44b6-4bbc-9d7f-0d4dfa0cd5d0&verifyMsg="
     },
     {
       "key": "extra:dongchedi",
@@ -388,8 +396,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1082,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 437,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "extra:tophub-ent",
@@ -438,8 +446,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 542,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 601,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "extra:decrypt-day",
@@ -488,8 +496,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 856,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 613,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "extra:csyx",
@@ -513,8 +521,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 71,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 47,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "extra:ark-yituliu",
@@ -538,8 +546,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 625,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 357,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "extra:prts-plus",
@@ -563,8 +571,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 857,
-      "checkedAt": "2026-12-27T15:30:51.833Z"
+      "latencyMs": 820,
+      "checkedAt": "2026-12-27T15:32:07.688Z"
     },
     {
       "key": "extra:wow-armory",
@@ -588,8 +596,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1105,
-      "checkedAt": "2026-12-27T15:30:51.833Z",
+      "latencyMs": 814,
+      "checkedAt": "2026-12-27T15:32:07.688Z",
       "finalUrl": "https://wow.blizzard.cn/worldsoul/armory/"
     },
     {
@@ -664,8 +672,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 907,
-      "checkedAt": "2026-12-27T15:30:51.833Z",
+      "latencyMs": 1002,
+      "checkedAt": "2026-12-27T15:32:07.688Z",
       "finalUrl": "http://wowbeacon.cn/"
     },
     {
