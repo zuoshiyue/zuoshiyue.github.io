@@ -38,7 +38,9 @@
     "zuoshiyue/oil-price-viewer": "油价看板",
     "zuoshiyue/aqua-cup": "晨杯",
     "zuoshiyue/image-gallery": "星轨画廊",
-    "zuoshiyue/docs": "文档站"
+    "zuoshiyue/docs": "文档站",
+    "zuoshiyue/cut-deck": "减脂舱",
+    "zuoshiyue/cyber-divination": "赛博铜钱"
   },
   "notes": {
     "zuoshiyue/trending-radar": "GitHub Trending 官方榜每 2 小时抓取，转成中文速报：趋势榜、新星速览、话题归类与 README 速读。",
@@ -46,7 +48,9 @@
     "zuoshiyue/oil-price-viewer": "发改委 92／95／98／0 号挂牌价，含 31 省对比、阶梯走势与 Brent 原油叠加对照。",
     "zuoshiyue/aqua-cup": "每日饮水提醒与记录，按含水量折算净水，每天凌晨自动开启新的一天。",
     "zuoshiyue/image-gallery": "个人图片画廊：瀑布流排布、灯箱放大、分类筛选与键盘导航；照片放进 photos/<分类>/ 即自动收录。",
-    "zuoshiyue/docs": "docsify 文档站：各站点的使用说明与开发手册，push 即发布。"
+    "zuoshiyue/docs": "docsify 文档站：各站点的使用说明与开发手册，push 即发布。",
+    "zuoshiyue/cut-deck": "大体重减脂训练计划管理：适应期／进阶期两套周计划、跟练倒计时、组记录与身体数据趋势，纯本地存储。",
+    "zuoshiyue/cyber-divination": "赛博铜钱起卦：三枚铜钱摇卦得本卦与变卦，附卦辞爻辞解读与卦象直查，纯静态、无需登录。"
   },
   "tags": {
     "zuoshiyue/trending-radar": [
@@ -72,6 +76,16 @@
     "zuoshiyue/docs": [
       "文档",
       "手册"
+    ],
+    "zuoshiyue/cut-deck": [
+      "健身",
+      "减脂",
+      "工具"
+    ],
+    "zuoshiyue/cyber-divination": [
+      "占卜",
+      "娱乐",
+      "周易"
     ]
   },
   "category": {
@@ -80,7 +94,9 @@
     "zuoshiyue/oil-price-viewer": "self",
     "zuoshiyue/aqua-cup": "self",
     "zuoshiyue/image-gallery": "self",
-    "zuoshiyue/docs": "self"
+    "zuoshiyue/docs": "self",
+    "zuoshiyue/cut-deck": "self",
+    "zuoshiyue/cyber-divination": "self"
   },
   "hidden": [],
   "extra": [
