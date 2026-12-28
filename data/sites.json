@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T02:28:30.349Z",
-  "checkedAt": "2026-12-28T02:28:30.349Z",
+  "generatedAt": "2026-12-28T02:43:20.354Z",
+  "checkedAt": "2026-12-28T02:43:20.354Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 25,
@@ -34,37 +34,6 @@
   ],
   "sites": [
     {
-      "key": "zuoshiyue/trending-radar",
-      "name": "trending-radar",
-      "displayName": "热榜雷达",
-      "url": "https://zuoshiyue.github.io/trending-radar/",
-      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
-      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报：趋势榜、新星、高热、话题归类与 README 速读",
-      "note": "GitHub Trending 官方榜每 2 小时抓取，转成中文速报：趋势榜、新星速览、话题归类与 README 速读。",
-      "language": "JavaScript",
-      "topics": [
-        "chinese",
-        "data-visualization",
-        "github-pages",
-        "github-trending",
-        "static-site",
-        "tech-news"
-      ],
-      "tags": [
-        "资讯",
-        "每日更新"
-      ],
-      "category": "self",
-      "order": 0,
-      "skipCheck": false,
-      "origin": "pages",
-      "pushedAt": "2026-12-28T02:15:43Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 181,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
-    },
-    {
       "key": "zuoshiyue/gold-price-viewer",
       "name": "gold-price-viewer",
       "displayName": "金价看板",
@@ -89,11 +58,42 @@
       "order": 0,
       "skipCheck": false,
       "origin": "pages",
-      "pushedAt": "2026-12-28T02:13:13Z",
+      "pushedAt": "2026-12-28T02:43:10Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 185,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 107,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
+    },
+    {
+      "key": "zuoshiyue/trending-radar",
+      "name": "trending-radar",
+      "displayName": "热榜雷达",
+      "url": "https://zuoshiyue.github.io/trending-radar/",
+      "repoUrl": "https://github.com/zuoshiyue/trending-radar",
+      "description": "热榜雷达 · 把 GitHub Trending 变成能刷的中文情报速报：趋势榜、新星、高热、话题归类与 README 速读",
+      "note": "GitHub Trending 官方榜每 2 小时抓取，转成中文速报：趋势榜、新星速览、话题归类与 README 速读。",
+      "language": "JavaScript",
+      "topics": [
+        "chinese",
+        "data-visualization",
+        "github-pages",
+        "github-trending",
+        "static-site",
+        "tech-news"
+      ],
+      "tags": [
+        "资讯",
+        "每日更新"
+      ],
+      "category": "self",
+      "order": 0,
+      "skipCheck": false,
+      "origin": "pages",
+      "pushedAt": "2026-12-28T02:30:49Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 61,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -123,8 +123,8 @@
       "pushedAt": "2026-12-28T00:46:00Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 177,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 69,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "zuoshiyue/cut-deck",
@@ -148,8 +148,8 @@
       "pushedAt": "2026-12-27T15:30:34Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 122,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 66,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "zuoshiyue/mini-game-hub",
@@ -178,8 +178,8 @@
       "pushedAt": "2026-12-27T10:23:49Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 71,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 79,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "zuoshiyue/cyber-divination",
@@ -203,8 +203,8 @@
       "pushedAt": "2026-12-26T01:36:06Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 84,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 79,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "zuoshiyue/image-gallery",
@@ -234,8 +234,8 @@
       "pushedAt": "2026-12-16T05:40:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 57,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 64,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "zuoshiyue/docs",
@@ -264,8 +264,8 @@
       "pushedAt": "2026-12-16T05:08:48Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 33,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 42,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -295,8 +295,8 @@
       "pushedAt": "2026-12-16T05:08:39Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 27,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 26,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "extra:bilibili",
@@ -320,9 +320,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1684,
-      "checkedAt": "2026-12-28T02:28:30.349Z",
-      "finalUrl": "https://www.bilibili.com/zh-Hans"
+      "latencyMs": 1001,
+      "checkedAt": "2026-12-28T02:43:20.354Z",
+      "finalUrl": "https://www.bilibili.com/index.html"
     },
     {
       "key": "extra:weibo-hot",
@@ -370,9 +370,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1684,
-      "checkedAt": "2026-12-28T02:28:30.349Z",
-      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__742b9351-31b4-4044-b421-ce13387f9d13&verifyMsg="
+      "latencyMs": 1896,
+      "checkedAt": "2026-12-28T02:43:20.354Z",
+      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__96e14e51-0ef6-42ba-89a4-5460b3cc3963&verifyMsg="
     },
     {
       "key": "extra:dongchedi",
@@ -396,8 +396,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1670,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 1270,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "extra:tophub-ent",
@@ -444,10 +444,10 @@
       "skipCheck": false,
       "origin": "manual",
       "pushedAt": "",
-      "status": "bad",
-      "statusCode": 0,
-      "latencyMs": 15001,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 524,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "extra:decrypt-day",
@@ -496,8 +496,8 @@
       "pushedAt": "",
       "status": "bad",
       "statusCode": 0,
-      "latencyMs": 348,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 416,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "extra:csyx",
@@ -521,8 +521,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 404,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 224,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "extra:ark-yituliu",
@@ -546,8 +546,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 943,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 722,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "extra:prts-plus",
@@ -571,8 +571,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 752,
-      "checkedAt": "2026-12-28T02:28:30.349Z"
+      "latencyMs": 833,
+      "checkedAt": "2026-12-28T02:43:20.354Z"
     },
     {
       "key": "extra:wow-armory",
@@ -596,8 +596,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 776,
-      "checkedAt": "2026-12-28T02:28:30.349Z",
+      "latencyMs": 1537,
+      "checkedAt": "2026-12-28T02:43:20.354Z",
       "finalUrl": "https://wow.blizzard.cn/worldsoul/armory/"
     },
     {
@@ -672,8 +672,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 778,
-      "checkedAt": "2026-12-28T02:28:30.349Z",
+      "latencyMs": 1177,
+      "checkedAt": "2026-12-28T02:43:20.354Z",
       "finalUrl": "http://wowbeacon.cn/"
     },
     {
