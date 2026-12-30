@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T23:45:15.155Z",
-  "checkedAt": "2026-12-30T23:45:15.155Z",
+  "generatedAt": "2026-12-30T23:59:44.081Z",
+  "checkedAt": "2026-12-30T23:59:44.081Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 25,
@@ -58,11 +58,42 @@
       "order": 0,
       "skipCheck": false,
       "origin": "pages",
-      "pushedAt": "2026-12-30T23:31:56Z",
+      "pushedAt": "2026-12-30T23:47:00Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 157,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 146,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
+    },
+    {
+      "key": "zuoshiyue/gold-price-viewer",
+      "name": "gold-price-viewer",
+      "displayName": "金价看板",
+      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
+      "description": "金价看板 · 国际金价、上金所 Au99.99 与 34 家金店金价及溢价对比，15 分钟自动刷新",
+      "note": "国际金价（伦敦金现、COMEX 黄金）、上金所 Au99.99 与 34 家金店足金／饰品金价，含较交易所基准的溢价对比。",
+      "language": "JavaScript",
+      "topics": [
+        "chinese",
+        "data-visualization",
+        "finance",
+        "github-pages",
+        "gold-price",
+        "static-site"
+      ],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "category": "self",
+      "order": 0,
+      "skipCheck": false,
+      "origin": "pages",
+      "pushedAt": "2026-12-30T23:45:09Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 88,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "zuoshiyue/oil-price-viewer",
@@ -92,39 +123,8 @@
       "pushedAt": "2026-12-30T23:17:29Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 186,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
-    },
-    {
-      "key": "zuoshiyue/gold-price-viewer",
-      "name": "gold-price-viewer",
-      "displayName": "金价看板",
-      "url": "https://zuoshiyue.github.io/gold-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/gold-price-viewer",
-      "description": "金价看板 · 国际金价、上金所 Au99.99 与 34 家金店金价及溢价对比，15 分钟自动刷新",
-      "note": "国际金价（伦敦金现、COMEX 黄金）、上金所 Au99.99 与 34 家金店足金／饰品金价，含较交易所基准的溢价对比。",
-      "language": "JavaScript",
-      "topics": [
-        "chinese",
-        "data-visualization",
-        "finance",
-        "github-pages",
-        "gold-price",
-        "static-site"
-      ],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "category": "self",
-      "order": 0,
-      "skipCheck": false,
-      "origin": "pages",
-      "pushedAt": "2026-12-30T23:15:04Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 172,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 98,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "zuoshiyue/mini-game-hub",
@@ -153,8 +153,8 @@
       "pushedAt": "2026-12-30T10:50:54Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 159,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 211,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "zuoshiyue/cut-deck",
@@ -178,8 +178,8 @@
       "pushedAt": "2026-12-28T08:19:27Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 24,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 44,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "zuoshiyue/cyber-divination",
@@ -203,8 +203,8 @@
       "pushedAt": "2026-12-26T01:36:06Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 76,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 90,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "zuoshiyue/image-gallery",
@@ -234,8 +234,8 @@
       "pushedAt": "2026-12-16T05:40:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 80,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 64,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "zuoshiyue/docs",
@@ -264,8 +264,8 @@
       "pushedAt": "2026-12-16T05:08:48Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 50,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 48,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -295,8 +295,8 @@
       "pushedAt": "2026-12-16T05:08:39Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 45,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 120,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "extra:bilibili",
@@ -320,8 +320,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1401,
-      "checkedAt": "2026-12-30T23:45:15.155Z",
+      "latencyMs": 1075,
+      "checkedAt": "2026-12-30T23:59:44.081Z",
       "finalUrl": "https://www.bilibili.com/zh-Hans"
     },
     {
@@ -370,9 +370,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 2043,
-      "checkedAt": "2026-12-30T23:45:15.155Z",
-      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__27eba08a-7eb7-4e02-9133-69f6e9dd1509&verifyMsg="
+      "latencyMs": 1746,
+      "checkedAt": "2026-12-30T23:59:44.081Z",
+      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__1a7c128a-505d-4bd8-8589-3bf317dd1001&verifyMsg="
     },
     {
       "key": "extra:dongchedi",
@@ -396,8 +396,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1179,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 1699,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "extra:tophub-ent",
@@ -446,8 +446,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 549,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 610,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "extra:decrypt-day",
@@ -496,8 +496,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1229,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 976,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "extra:csyx",
@@ -521,8 +521,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 88,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 103,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "extra:ark-yituliu",
@@ -546,8 +546,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 656,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 1070,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "extra:prts-plus",
@@ -571,8 +571,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1147,
-      "checkedAt": "2026-12-30T23:45:15.155Z"
+      "latencyMs": 938,
+      "checkedAt": "2026-12-30T23:59:44.081Z"
     },
     {
       "key": "extra:wow-armory",
@@ -596,8 +596,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1155,
-      "checkedAt": "2026-12-30T23:45:15.155Z",
+      "latencyMs": 1348,
+      "checkedAt": "2026-12-30T23:59:44.081Z",
       "finalUrl": "https://wow.blizzard.cn/worldsoul/armory/"
     },
     {
@@ -672,8 +672,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 624,
-      "checkedAt": "2026-12-30T23:45:15.155Z",
+      "latencyMs": 895,
+      "checkedAt": "2026-12-30T23:59:44.081Z",
       "finalUrl": "http://wowbeacon.cn/"
     },
     {
