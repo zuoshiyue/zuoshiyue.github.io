@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T12:51:35.980Z",
-  "checkedAt": "2027-01-01T12:51:35.980Z",
+  "generatedAt": "2027-01-01T13:06:24.922Z",
+  "checkedAt": "2027-01-01T13:06:24.922Z",
   "owner": "zuoshiyue",
   "hub": "https://zuoshiyue.github.io/",
   "count": 25,
@@ -58,11 +58,42 @@
       "order": 0,
       "skipCheck": false,
       "origin": "pages",
-      "pushedAt": "2027-01-01T12:37:39Z",
+      "pushedAt": "2027-01-01T12:52:50Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 74,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 175,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
+    },
+    {
+      "key": "zuoshiyue/oil-price-viewer",
+      "name": "oil-price-viewer",
+      "displayName": "油价看板",
+      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
+      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
+      "description": "油价看板 · 发改委 92/95/98/0 号挂牌价，31 省对比叠加 Brent 原油走势",
+      "note": "发改委 92／95／98／0 号挂牌价，含 31 省对比、阶梯走势与 Brent 原油叠加对照。",
+      "language": "JavaScript",
+      "topics": [
+        "chinese",
+        "data-visualization",
+        "fuel-price",
+        "github-pages",
+        "oil-price",
+        "static-site"
+      ],
+      "tags": [
+        "行情",
+        "工具"
+      ],
+      "category": "self",
+      "order": 0,
+      "skipCheck": false,
+      "origin": "pages",
+      "pushedAt": "2027-01-01T12:52:25Z",
+      "status": "ok",
+      "statusCode": 200,
+      "latencyMs": 131,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "zuoshiyue/gold-price-viewer",
@@ -92,8 +123,8 @@
       "pushedAt": "2027-01-01T12:21:31Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 67,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 167,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "zuoshiyue/mini-game-hub",
@@ -122,39 +153,8 @@
       "pushedAt": "2027-01-01T11:13:05Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 85,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
-    },
-    {
-      "key": "zuoshiyue/oil-price-viewer",
-      "name": "oil-price-viewer",
-      "displayName": "油价看板",
-      "url": "https://zuoshiyue.github.io/oil-price-viewer/",
-      "repoUrl": "https://github.com/zuoshiyue/oil-price-viewer",
-      "description": "油价看板 · 发改委 92/95/98/0 号挂牌价，31 省对比叠加 Brent 原油走势",
-      "note": "发改委 92／95／98／0 号挂牌价，含 31 省对比、阶梯走势与 Brent 原油叠加对照。",
-      "language": "JavaScript",
-      "topics": [
-        "chinese",
-        "data-visualization",
-        "fuel-price",
-        "github-pages",
-        "oil-price",
-        "static-site"
-      ],
-      "tags": [
-        "行情",
-        "工具"
-      ],
-      "category": "self",
-      "order": 0,
-      "skipCheck": false,
-      "origin": "pages",
-      "pushedAt": "2027-01-01T09:22:35Z",
-      "status": "ok",
-      "statusCode": 200,
-      "latencyMs": 111,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 121,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "zuoshiyue/cut-deck",
@@ -178,8 +178,8 @@
       "pushedAt": "2026-12-28T08:19:27Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 77,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 54,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "zuoshiyue/cyber-divination",
@@ -203,8 +203,8 @@
       "pushedAt": "2026-12-26T01:36:06Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 32,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 106,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "zuoshiyue/image-gallery",
@@ -234,8 +234,8 @@
       "pushedAt": "2026-12-16T05:40:38Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 78,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 73,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "zuoshiyue/docs",
@@ -264,8 +264,8 @@
       "pushedAt": "2026-12-16T05:08:48Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 43,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 57,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "zuoshiyue/aqua-cup",
@@ -295,8 +295,8 @@
       "pushedAt": "2026-12-16T05:08:39Z",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 50,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 59,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "extra:bilibili",
@@ -320,8 +320,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 584,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 528,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "extra:weibo-hot",
@@ -369,9 +369,9 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1945,
-      "checkedAt": "2027-01-01T12:51:35.980Z",
-      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__3c54df18-644a-4d60-86a8-e01295c53d60&verifyMsg="
+      "latencyMs": 2440,
+      "checkedAt": "2027-01-01T13:06:24.922Z",
+      "finalUrl": "https://www.rednote.com/website-login/error?redirectPath=http%3A%2F%2Fwww.rednote.com%2Fexplore%3Flanguage%3Dzh-CN&error_code=300011&error_msg=Account%20exception%2C%20please%20retry%20later&uuid=sg__a3f3ecec-7533-4b78-a6b7-951323fff5c7&verifyMsg="
     },
     {
       "key": "extra:dongchedi",
@@ -395,8 +395,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1416,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 1023,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "extra:tophub-ent",
@@ -445,8 +445,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 569,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 602,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "extra:decrypt-day",
@@ -495,8 +495,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 1050,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 930,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "extra:csyx",
@@ -520,8 +520,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 418,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 124,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "extra:ark-yituliu",
@@ -545,8 +545,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 842,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 1000,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "extra:prts-plus",
@@ -570,8 +570,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 792,
-      "checkedAt": "2027-01-01T12:51:35.980Z"
+      "latencyMs": 1334,
+      "checkedAt": "2027-01-01T13:06:24.922Z"
     },
     {
       "key": "extra:wow-armory",
@@ -595,8 +595,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 13645,
-      "checkedAt": "2027-01-01T12:51:35.980Z",
+      "latencyMs": 1365,
+      "checkedAt": "2027-01-01T13:06:24.922Z",
       "finalUrl": "https://wow.blizzard.cn/worldsoul/armory/"
     },
     {
@@ -671,8 +671,8 @@
       "pushedAt": "",
       "status": "ok",
       "statusCode": 200,
-      "latencyMs": 844,
-      "checkedAt": "2027-01-01T12:51:35.980Z",
+      "latencyMs": 1815,
+      "checkedAt": "2027-01-01T13:06:24.922Z",
       "finalUrl": "http://wowbeacon.cn/"
     },
     {
